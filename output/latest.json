@@ -1,169 +1,169 @@
 {
-  "date": "2026-11-28",
-  "generated_utc": "2026-11-28T20:37:55+00:00",
-  "universe_size": 111,
-  "scanned": 110,
+  "date": "2026-11-29",
+  "generated_utc": "2026-11-29T20:28:55+00:00",
+  "universe_size": 122,
+  "scanned": 121,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": -1.9,
-    "last": 59284.7
+    "change_3d_pct": -0.41,
+    "last": 60300.0
   },
   "setups": [
     {
-      "symbol": "TAG",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 0.000531,
-      "stop": 0.0005222,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        0.0005468,
-        0.0005735,
-        0.0005981
-      ],
-      "tp_r": [
-        1.8,
-        4.83,
-        7.62
-      ],
-      "risk_pct": 1.66,
-      "score": 8.973200148427091,
-      "facts": [
-        "4H closed above the 0.0005286 resistance 4 bars ago and is holding above it, low already retested the level",
-        "level rejected price 10x before the flip",
-        "reclaim bar volume 112.8x the 20-bar average",
-        "above the 1H 200MA",
-        "still under the 4H/daily 200MA",
-        "7d: +23.2% vs BTC -0.1% (RS +23.3%)"
-      ],
-      "chart_tf": "4h",
-      "level": 0.0005286,
-      "source": "gate",
-      "extra": {},
-      "chart": "output/charts/2026-11-28_TAG.png",
-      "alert": "Market long TAG here at CMP (0.000531). No DCA, 4H close under 0.0005222 for stops, TPs above \u2014 TP1 0.0005468 (1.8R) \u00b7 TP2 0.0005735 (4.8R) \u00b7 TP3 0.0005981 (7.6R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
-    {
-      "symbol": "NIGHT",
+      "symbol": "SENT",
       "kind": "daily_breakout",
       "label": "Daily range breakout",
-      "entry": 0.052439,
-      "stop": 0.05103,
+      "entry": 0.02497,
+      "stop": 0.0241,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.05536,
-        0.05733,
-        0.0675
+        0.02629,
+        0.02775,
+        0.03411
       ],
       "tp_r": [
-        2.07,
-        3.47,
-        10.69
+        1.52,
+        3.2,
+        10.51
       ],
-      "risk_pct": 2.69,
-      "score": 8.751906557812868,
+      "risk_pct": 3.48,
+      "score": 8.443263356865765,
       "facts": [
-        "daily close above the 20-day range high 0.052342 (0 day(s) ago) and holding",
-        "range depth 41% \u2192 measured move ~0.067506",
+        "daily close above the 20-day range high 0.02472 (1 day(s) ago) and holding",
+        "range depth 61% \u2192 measured move ~0.03411",
         "above the 1H/4H/daily 200MA",
-        "7d: +18.3% vs BTC -0.1% (RS +18.4%)"
+        "7d: +24.7% vs BTC -1.6% (RS +26.2%)"
       ],
       "chart_tf": "4h",
-      "level": 0.052342,
+      "level": 0.02472,
       "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-11-28_NIGHT.png",
-      "alert": "Market long NIGHT here at CMP (0.052439). No DCA, 4H close under 0.05103 for stops, TPs above \u2014 TP1 0.05536 (2.1R) \u00b7 TP2 0.05733 (3.5R) \u00b7 TP3 0.0675 (10.7R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "chart": "output/charts/2026-11-29_SENT.png",
+      "alert": "Market long SENT here at CMP (0.02497). No DCA, 4H close under 0.0241 for stops, TPs above \u2014 TP1 0.02629 (1.5R) \u00b7 TP2 0.02775 (3.2R) \u00b7 TP3 0.03411 (10.5R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
     },
     {
-      "symbol": "UP",
+      "symbol": "EWY",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 0.2156,
-      "stop": 0.2109,
+      "entry": 141.25,
+      "stop": 138.9,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.2248,
-        0.2376,
-        0.2526
+        145.4,
+        152.4,
+        159.5
       ],
       "tp_r": [
-        1.96,
-        4.68,
-        7.87
+        1.77,
+        4.74,
+        7.77
       ],
-      "risk_pct": 2.18,
-      "score": 8.134213232163741,
+      "risk_pct": 1.66,
+      "score": 8.376025427438252,
       "facts": [
-        "4H closed above the 0.2135 resistance 2 bars ago and is holding above it, low already retested the level",
-        "level rejected price 6x before the flip",
-        "reclaim bar volume 1.0x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +4.8% vs BTC -0.1% (RS +4.9%)"
+        "4H closed above the 140.62 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 22x before the flip",
+        "reclaim bar volume 1.5x the 20-bar average",
+        "above the 1H 200MA",
+        "still under the 4H/daily 200MA",
+        "7d: +11.3% vs BTC -1.6% (RS +12.9%)"
       ],
       "chart_tf": "4h",
-      "level": 0.2135,
-      "source": "okx",
+      "level": 140.62,
+      "source": "gate",
       "extra": {},
-      "chart": "output/charts/2026-11-28_UP.png",
-      "alert": "Market long UP here at CMP (0.2156). No DCA, 4H close under 0.2109 for stops, TPs above \u2014 TP1 0.2248 (2.0R) \u00b7 TP2 0.2376 (4.7R) \u00b7 TP3 0.2526 (7.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-11-29_EWY.png",
+      "alert": "Market long EWY here at CMP (141.25). No DCA, 4H close under 138.9 for stops, TPs above \u2014 TP1 145.4 (1.8R) \u00b7 TP2 152.4 (4.7R) \u00b7 TP3 159.5 (7.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "SKHYNIXSTOCK",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 885.82,
+      "stop": 872.2,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        921.9,
+        940.9,
+        969.5
+      ],
+      "tp_r": [
+        2.65,
+        4.04,
+        6.14
+      ],
+      "risk_pct": 1.54,
+      "score": 8.17715205775018,
+      "facts": [
+        "4H closed above the 882.82 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 21x before the flip",
+        "reclaim bar volume 0.4x the 20-bar average",
+        "above the 1H 200MA",
+        "still under the 4H 200MA",
+        "7d: +11.4% vs BTC -1.6% (RS +13.0%)"
+      ],
+      "chart_tf": "4h",
+      "level": 882.82,
+      "source": "mexc",
+      "extra": {},
+      "chart": "output/charts/2026-11-29_SKHYNIXSTOCK.png",
+      "alert": "Market long SKHYNIXSTOCK here at CMP (885.82). No DCA, 4H close under 872.2 for stops, TPs above \u2014 TP1 921.9 (2.6R) \u00b7 TP2 940.9 (4.0R) \u00b7 TP3 969.5 (6.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     }
   ],
   "watchlist": [
     {
-      "symbol": "WIF",
+      "symbol": "SKHYNIX",
       "kind": "sr_flip",
-      "score": 7.85,
-      "entry": 0.1367,
-      "stop": 0.1345
+      "score": 8.17,
+      "entry": 885.7,
+      "stop": 872.1
+    },
+    {
+      "symbol": "NIGHT",
+      "kind": "daily_breakout",
+      "score": 7.98,
+      "entry": 0.05476,
+      "stop": 0.05103
     },
     {
       "symbol": "ANTHROPIC",
       "kind": "sr_flip",
-      "score": 5.9,
-      "entry": 91.68,
-      "stop": 90.09
+      "score": 7.36,
+      "entry": 93.68,
+      "stop": 92.11
     },
     {
-      "symbol": "LINK",
-      "kind": "ma_retest",
-      "score": 5.72,
-      "entry": 9.044,
-      "stop": 8.806
+      "symbol": "UNITREE",
+      "kind": "daily_breakout",
+      "score": 7.03,
+      "entry": 119.07,
+      "stop": 110.3
     },
     {
-      "symbol": "SAGA",
-      "kind": "ma_retest",
-      "score": 5.19,
-      "entry": 0.01356,
-      "stop": 0.01329
+      "symbol": "O",
+      "kind": "daily_breakout",
+      "score": 6.78,
+      "entry": 0.6854,
+      "stop": 0.6421
     },
     {
-      "symbol": "HYPE",
-      "kind": "range_low",
-      "score": 4.23,
-      "entry": 62.44,
-      "stop": 58.85
+      "symbol": "UP",
+      "kind": "sr_flip",
+      "score": 5.94,
+      "entry": 0.2403,
+      "stop": 0.2347
     },
     {
-      "symbol": "BCH",
-      "kind": "range_low",
-      "score": 4.03,
-      "entry": 209.1,
-      "stop": 199.6
-    },
-    {
-      "symbol": "SKY",
-      "kind": "range_low",
-      "score": 3.99,
-      "entry": 0.04746,
-      "stop": 0.04435
+      "symbol": "NVIDIA",
+      "kind": "compression",
+      "score": 5.36,
+      "entry": 152.26,
+      "stop": 146.7
     }
   ]
 }

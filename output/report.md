@@ -1,61 +1,61 @@
-# Neil-style setups — 2026-11-28
+# Neil-style setups — 2026-11-29
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -1.9%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -0.4%)
 
-Scanned 110 USDT perps; 12 raw setups; showing top 3.
+Scanned 121 USDT perps; 34 raw setups; showing top 3.
 
-## 1. TAG — 4H SR flip / retest  (score 9.0)
+## 1. SENT — Daily range breakout  (score 8.4)
 
-> Market long TAG here at CMP (0.000531). No DCA, 4H close under 0.0005222 for stops, TPs above — TP1 0.0005468 (1.8R) · TP2 0.0005735 (4.8R) · TP3 0.0005981 (7.6R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long SENT here at CMP (0.02497). No DCA, 4H close under 0.0241 for stops, TPs above — TP1 0.02629 (1.5R) · TP2 0.02775 (3.2R) · TP3 0.03411 (10.5R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
 
-Risk to stop: 1.66% · TP1 1.8R · TP2 4.8R · TP3 7.6R
+Risk to stop: 3.48% · TP1 1.5R · TP2 3.2R · TP3 10.5R
 
 Why it qualifies:
-- 4H closed above the 0.0005286 resistance 4 bars ago and is holding above it, low already retested the level
-- level rejected price 10x before the flip
-- reclaim bar volume 112.8x the 20-bar average
+- daily close above the 20-day range high 0.02472 (1 day(s) ago) and holding
+- range depth 61% → measured move ~0.03411
+- above the 1H/4H/daily 200MA
+- 7d: +24.7% vs BTC -1.6% (RS +26.2%)
+
+![chart](output/charts/2026-11-29_SENT.png)
+
+## 2. EWY — 4H SR flip / retest  (score 8.4)
+
+> Market long EWY here at CMP (141.25). No DCA, 4H close under 138.9 for stops, TPs above — TP1 145.4 (1.8R) · TP2 152.4 (4.7R) · TP3 159.5 (7.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+
+Risk to stop: 1.66% · TP1 1.8R · TP2 4.7R · TP3 7.8R
+
+Why it qualifies:
+- 4H closed above the 140.62 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 22x before the flip
+- reclaim bar volume 1.5x the 20-bar average
 - above the 1H 200MA
 - still under the 4H/daily 200MA
-- 7d: +23.2% vs BTC -0.1% (RS +23.3%)
+- 7d: +11.3% vs BTC -1.6% (RS +12.9%)
 
-![chart](output/charts/2026-11-28_TAG.png)
+![chart](output/charts/2026-11-29_EWY.png)
 
-## 2. NIGHT — Daily range breakout  (score 8.8)
+## 3. SKHYNIXSTOCK — 4H SR flip / retest  (score 8.2)
 
-> Market long NIGHT here at CMP (0.052439). No DCA, 4H close under 0.05103 for stops, TPs above — TP1 0.05536 (2.1R) · TP2 0.05733 (3.5R) · TP3 0.0675 (10.7R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+> Market long SKHYNIXSTOCK here at CMP (885.82). No DCA, 4H close under 872.2 for stops, TPs above — TP1 921.9 (2.6R) · TP2 940.9 (4.0R) · TP3 969.5 (6.1R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.69% · TP1 2.1R · TP2 3.5R · TP3 10.7R
-
-Why it qualifies:
-- daily close above the 20-day range high 0.052342 (0 day(s) ago) and holding
-- range depth 41% → measured move ~0.067506
-- above the 1H/4H/daily 200MA
-- 7d: +18.3% vs BTC -0.1% (RS +18.4%)
-
-![chart](output/charts/2026-11-28_NIGHT.png)
-
-## 3. UP — 4H SR flip / retest  (score 8.1)
-
-> Market long UP here at CMP (0.2156). No DCA, 4H close under 0.2109 for stops, TPs above — TP1 0.2248 (2.0R) · TP2 0.2376 (4.7R) · TP3 0.2526 (7.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
-
-Risk to stop: 2.18% · TP1 2.0R · TP2 4.7R · TP3 7.9R
+Risk to stop: 1.54% · TP1 2.6R · TP2 4.0R · TP3 6.1R
 
 Why it qualifies:
-- 4H closed above the 0.2135 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 6x before the flip
-- reclaim bar volume 1.0x the 20-bar average
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +4.8% vs BTC -0.1% (RS +4.9%)
+- 4H closed above the 882.82 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 21x before the flip
+- reclaim bar volume 0.4x the 20-bar average
+- above the 1H 200MA
+- still under the 4H 200MA
+- 7d: +11.4% vs BTC -1.6% (RS +13.0%)
 
-![chart](output/charts/2026-11-28_UP.png)
+![chart](output/charts/2026-11-29_SKHYNIXSTOCK.png)
 
 ## Watchlist (next in line)
 
-- WIF — sr_flip (score 7.85)
-- ANTHROPIC — sr_flip (score 5.9)
-- LINK — ma_retest (score 5.72)
-- SAGA — ma_retest (score 5.19)
-- HYPE — range_low (score 4.23)
-- BCH — range_low (score 4.03)
-- SKY — range_low (score 3.99)
+- SKHYNIX — sr_flip (score 8.17)
+- NIGHT — daily_breakout (score 7.98)
+- ANTHROPIC — sr_flip (score 7.36)
+- UNITREE — daily_breakout (score 7.03)
+- O — daily_breakout (score 6.78)
+- UP — sr_flip (score 5.94)
+- NVIDIA — compression (score 5.36)
