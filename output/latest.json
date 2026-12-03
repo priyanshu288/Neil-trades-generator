@@ -1,168 +1,171 @@
 {
-  "date": "2026-12-02",
-  "generated_utc": "2026-12-02T11:23:03+00:00",
-  "universe_size": 164,
-  "scanned": 163,
+  "date": "2026-12-03",
+  "generated_utc": "2026-12-03T15:03:55+00:00",
+  "universe_size": 174,
+  "scanned": 173,
   "btc": {
-    "trend": "chop",
-    "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
+    "trend": "down",
+    "note": "BTC below its 4H 50MA and pressing recent lows \u2014 Neil sits on hands here; scalp-size only.",
     "above_4h_200": false,
-    "change_3d_pct": 1.18,
-    "last": 59760.0
+    "change_3d_pct": -10.16,
+    "last": 52882.8
   },
   "setups": [
     {
-      "symbol": "DRAM",
+      "symbol": "SAMSUNG",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 41.42,
-      "stop": 40.75,
+      "entry": 152.7,
+      "stop": 148.6,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        43.01,
-        45.34,
-        47.88
+        163.6,
+        172.0,
+        182.3
       ],
       "tp_r": [
-        2.37,
-        5.85,
-        9.64
+        2.66,
+        4.71,
+        7.22
       ],
-      "risk_pct": 1.62,
-      "score": 9.77619388439345,
+      "risk_pct": 2.69,
+      "score": 9.224915530991215,
       "facts": [
-        "4H closed above the 41.25 resistance 10 bars ago and is holding above it, low already retested the level",
-        "level rejected price 11x before the flip",
-        "reclaim bar volume 2.5x the 20-bar average",
+        "4H closed above the 150.42 resistance 4 bars ago and is holding above it, low already retested the level",
+        "level rejected price 23x before the flip",
+        "reclaim bar volume 1.9x the 20-bar average",
         "above the 1H/4H 200MA",
-        "7d: +27.6% vs BTC +2.5% (RS +25.2%)"
+        "7d: +19.2% vs BTC -12.9% (RS +32.0%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
-      "level": 41.25,
+      "level": 150.42,
       "source": "gate",
       "extra": {},
-      "chart": "output/charts/2026-12-02_DRAM.png",
-      "alert": "Market long DRAM here at CMP (41.42). No DCA, 4H close under 40.75 for stops, TPs above \u2014 TP1 43.01 (2.4R) \u00b7 TP2 45.34 (5.8R) \u00b7 TP3 47.88 (9.6R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-12-03_SAMSUNG.png",
+      "alert": "Market long SAMSUNG here at CMP (152.7). No DCA, 4H close under 148.6 for stops, TPs above \u2014 TP1 163.6 (2.7R) \u00b7 TP2 172 (4.7R) \u00b7 TP3 182.3 (7.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
-      "symbol": "WDC",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 322.6,
-      "stop": 314.2,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        338.1,
-        349.1,
-        360.8
-      ],
-      "tp_r": [
-        1.85,
-        3.15,
-        4.55
-      ],
-      "risk_pct": 2.6,
-      "score": 9.68743042562723,
-      "facts": [
-        "4H closed above the 318.1 resistance 12 bars ago and is holding above it, low already retested the level",
-        "level rejected price 8x before the flip",
-        "reclaim bar volume 6.0x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +28.6% vs BTC +2.5% (RS +26.2%)"
-      ],
-      "chart_tf": "4h",
-      "level": 318.1,
-      "source": "gate",
-      "extra": {},
-      "chart": "output/charts/2026-12-02_WDC.png",
-      "alert": "Market long WDC here at CMP (322.6). No DCA, 4H close under 314.2 for stops, TPs above \u2014 TP1 338.1 (1.9R) \u00b7 TP2 349.1 (3.1R) \u00b7 TP3 360.8 (4.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
-    {
-      "symbol": "TESLA",
+      "symbol": "STRK",
       "kind": "daily_breakout",
       "label": "Daily range breakout",
-      "entry": 419.94,
-      "stop": 394.9,
+      "entry": 0.03788,
+      "stop": 0.03702,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        465.2,
-        500.2,
-        542.6
+        0.03944,
+        0.04182,
+        0.04388
       ],
       "tp_r": [
         1.81,
-        3.21,
-        4.9
+        4.58,
+        6.98
       ],
-      "risk_pct": 5.96,
-      "score": 7.859282267853208,
+      "risk_pct": 2.27,
+      "score": 8.25564008374155,
       "facts": [
-        "daily close above the 20-day range high 405.09 (2 day(s) ago) and holding",
-        "range depth 17% \u2192 measured move ~465.21",
+        "daily close above the 20-day range high 0.03797 (0 day(s) ago) and holding",
+        "range depth 53% \u2192 measured move ~0.05115",
         "above the 1H/4H/daily 200MA",
-        "7d: +15.4% vs BTC +2.5% (RS +12.9%)"
+        "7d: +23.1% vs BTC -12.9% (RS +36.0%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
-      "level": 405.09,
+      "level": 0.03797,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-03_STRK.png",
+      "alert": "Market long STRK here at CMP (0.03788). No DCA, 4H close under 0.03702 for stops, TPs above \u2014 TP1 0.03944 (1.8R) \u00b7 TP2 0.04182 (4.6R) \u00b7 TP3 0.04388 (7.0R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    },
+    {
+      "symbol": "GOOGLSTOCK",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 290.77,
+      "stop": 283.9,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        303.1,
+        325.8,
+        342.5
+      ],
+      "tp_r": [
+        1.79,
+        5.1,
+        7.53
+      ],
+      "risk_pct": 2.36,
+      "score": 8.14671756153708,
+      "facts": [
+        "4H closed above the 287.41 resistance 18 bars ago and is holding above it, low already retested the level",
+        "level rejected price 20x before the flip",
+        "reclaim bar volume 4.8x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +5.2% vs BTC -12.9% (RS +18.1%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 287.41,
       "source": "mexc",
       "extra": {},
-      "chart": "output/charts/2026-12-02_TESLA.png",
-      "alert": "Market long TESLA here at CMP (419.94). No DCA, 4H close under 394.9 for stops, TPs above \u2014 TP1 465.2 (1.8R) \u00b7 TP2 500.2 (3.2R) \u00b7 TP3 542.6 (4.9R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "chart": "output/charts/2026-12-03_GOOGLSTOCK.png",
+      "alert": "Market long GOOGLSTOCK here at CMP (290.77). No DCA, 4H close under 283.9 for stops, TPs above \u2014 TP1 303.1 (1.8R) \u00b7 TP2 325.8 (5.1R) \u00b7 TP3 342.5 (7.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     }
   ],
   "watchlist": [
     {
-      "symbol": "SKHY",
+      "symbol": "BILL",
       "kind": "sr_flip",
-      "score": 9.49,
-      "entry": 130.83,
-      "stop": 128.4
+      "score": 7.88,
+      "entry": 0.004787,
+      "stop": 0.004716
     },
     {
-      "symbol": "SKHYSTOCK",
+      "symbol": "CXMT",
       "kind": "sr_flip",
-      "score": 9.4,
-      "entry": 130.8,
-      "stop": 128.4
+      "score": 7.52,
+      "entry": 5.868,
+      "stop": 5.738
     },
     {
-      "symbol": "EWY",
-      "kind": "sr_flip",
-      "score": 9.31,
-      "entry": 146.41,
-      "stop": 142.6
+      "symbol": "TESLA",
+      "kind": "daily_breakout",
+      "score": 7.21,
+      "entry": 425.01,
+      "stop": 394.9
     },
     {
-      "symbol": "KORU",
-      "kind": "sr_flip",
-      "score": 9.26,
-      "entry": 7.452,
-      "stop": 7.307
+      "symbol": "MRNA",
+      "kind": "ma_retest",
+      "score": 7.1,
+      "entry": 235.63,
+      "stop": 229.8
     },
     {
-      "symbol": "CBRS",
-      "kind": "sr_flip",
-      "score": 9.22,
-      "entry": 111.97,
-      "stop": 109.7
+      "symbol": "ANTHROPIC",
+      "kind": "daily_breakout",
+      "score": 7.1,
+      "entry": 117.22,
+      "stop": 112.2
     },
     {
-      "symbol": "CBRSSTOCK",
-      "kind": "sr_flip",
-      "score": 8.95,
-      "entry": 112.25,
-      "stop": 109.6
+      "symbol": "SKHYNIX",
+      "kind": "daily_breakout",
+      "score": 7.1,
+      "entry": 1021.8,
+      "stop": 980.7
     },
     {
-      "symbol": "ZHONGJI",
-      "kind": "sr_flip",
-      "score": 8.86,
-      "entry": 74.62,
-      "stop": 73.05
+      "symbol": "SKHYNIXSTOCK",
+      "kind": "daily_breakout",
+      "score": 7.1,
+      "entry": 1021.92,
+      "stop": 980.1
     }
   ]
 }
