@@ -1,57 +1,91 @@
 {
   "date": "2026-12-05",
-  "generated_utc": "2026-12-05T20:26:48+00:00",
-  "universe_size": 169,
-  "scanned": 168,
+  "generated_utc": "2026-12-05T21:00:41+00:00",
+  "universe_size": 168,
+  "scanned": 167,
   "btc": {
     "trend": "down",
     "note": "BTC below its 4H 50MA and pressing recent lows \u2014 Neil sits on hands here; scalp-size only.",
     "above_4h_200": false,
-    "change_3d_pct": -26.47,
-    "last": 43312.5
+    "change_3d_pct": -26.67,
+    "last": 43195.1
   },
   "setups": [
     {
-      "symbol": "VVV",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 23.795,
-      "stop": 23.31,
+      "symbol": "STRK",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 0.0478,
+      "stop": 0.04307,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        24.74,
-        25.5,
-        26.14
+        0.05983,
+        0.06589,
+        0.07251
       ],
       "tp_r": [
-        1.95,
-        3.52,
-        4.84
+        2.54,
+        3.82,
+        5.22
       ],
-      "risk_pct": 2.04,
-      "score": 6.579212520576428,
+      "risk_pct": 9.9,
+      "score": 8.3,
       "facts": [
-        "4H closed above the 23.602 resistance 2 bars ago and is holding above it, low already retested the level",
-        "level rejected price 1x before the flip",
-        "reclaim bar volume 1.4x the 20-bar average",
-        "above the 4H 200MA",
-        "still under the 1H 200MA",
-        "7d: -7.1% vs BTC -26.9% (RS +19.8%)",
+        "daily close above the 20-day range high 0.04418 (0 day(s) ago) and holding",
+        "range depth 81% \u2192 measured move ~0.06393",
+        "above the 1H/4H/daily 200MA",
+        "7d: +58.8% vs BTC -27.1% (RS +85.9%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
-      "level": 23.602,
+      "level": 0.04418,
       "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-12-05_VVV.png",
-      "alert": "Market long VVV here at CMP (23.8). No DCA, 4H close under 23.31 for stops, TPs above \u2014 TP1 24.74 (1.9R) \u00b7 TP2 25.5 (3.5R) \u00b7 TP3 26.14 (4.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-12-05_STRK.png",
+      "alert": "Market long STRK here at CMP (0.0478). No DCA, 4H close under 0.04307 for stops, TPs above \u2014 TP1 0.05983 (2.5R) \u00b7 TP2 0.06589 (3.8R) \u00b7 TP3 0.07251 (5.2R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    },
+    {
+      "symbol": "INIT",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 0.10377,
+      "stop": 0.1018,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.1073,
+        0.1146,
+        0.123
+      ],
+      "tp_r": [
+        1.79,
+        5.5,
+        9.76
+      ],
+      "risk_pct": 1.9,
+      "score": 6.942095119651844,
+      "facts": [
+        "4H closed above the 0.10304 resistance 14 bars ago and is holding above it, low already retested the level",
+        "level rejected price 5x before the flip",
+        "reclaim bar volume 1.4x the 20-bar average",
+        "above the 1H/daily 200MA",
+        "still under the 4H 200MA",
+        "7d: +22.8% vs BTC -27.1% (RS +49.9%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 0.10304,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-05_INIT.png",
+      "alert": "Market long INIT here at CMP (0.10377). No DCA, 4H close under 0.1018 for stops, TPs above \u2014 TP1 0.1073 (1.8R) \u00b7 TP2 0.1146 (5.5R) \u00b7 TP3 0.123 (9.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "SILVER",
       "kind": "compression",
       "label": "4H compression breakout",
-      "entry": 46.12,
+      "entry": 46.14,
       "stop": 44.06,
       "stop_tf": "4H",
       "dca": null,
@@ -61,19 +95,19 @@
         58.36
       ],
       "tp_r": [
-        1.45,
-        3.03,
-        5.94
+        1.43,
+        2.99,
+        5.88
       ],
-      "risk_pct": 4.47,
-      "score": 4.947876180323652,
+      "risk_pct": 4.51,
+      "score": 4.947911618211686,
       "facts": [
         "30-bar 4H box 42.33\u201346.92 (10.8% wide) after a 23% impulse",
         "ATR% at the 33th percentile of the last 120 bars \u2014 coiled",
-        "price in the top 17% of the box, above the 4H 20/50MA; measured move ~50.95",
+        "price in the top 16% of the box, above the 4H 20/50MA; measured move ~50.95",
         "above the 1H 200MA",
         "still under the 4H/daily 200MA",
-        "7d: +5.2% vs BTC -26.9% (RS +32.2%)",
+        "7d: +5.3% vs BTC -27.1% (RS +32.4%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
@@ -86,7 +120,7 @@
         ]
       },
       "chart": "output/charts/2026-12-05_SILVER.png",
-      "alert": "Market long SILVER here at CMP (46.12). No DCA, 4H close under 44.06 for stops, TPs above \u2014 TP1 49.11 (1.4R) \u00b7 TP2 52.36 (3.0R) \u00b7 TP3 58.36 (5.9R). Once TP1 hits, stops to BE. 4H compression should break to the upside imo \u2014 aiming to hit this breakout."
+      "alert": "Market long SILVER here at CMP (46.14). No DCA, 4H close under 44.06 for stops, TPs above \u2014 TP1 49.11 (1.4R) \u00b7 TP2 52.36 (3.0R) \u00b7 TP3 58.36 (5.9R). Once TP1 hits, stops to BE. 4H compression should break to the upside imo \u2014 aiming to hit this breakout."
     }
   ],
   "watchlist": []
