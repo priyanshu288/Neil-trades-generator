@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-06",
+  "generated_utc": "2026-12-06T20:27:41+00:00",
+  "universe_size": 126,
+  "scanned": 125,
+  "btc": {
+    "trend": "down",
+    "note": "BTC below its 4H 50MA and pressing recent lows \u2014 Neil sits on hands here; scalp-size only.",
+    "above_4h_200": false,
+    "change_3d_pct": -11.64,
+    "last": 46680.1
+  },
+  "setups": [
+    {
+      "symbol": "KORU",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 7.842,
+      "stop": 7.777,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        7.96,
+        8.05,
+        8.16
+      ],
+      "tp_r": [
+        1.82,
+        3.2,
+        4.89
+      ],
+      "risk_pct": 0.83,
+      "score": 8.777592900093108,
+      "facts": [
+        "4H closed above the 7.872 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 5x before the flip",
+        "reclaim bar volume 0.2x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "7d: +14.6% vs BTC -22.7% (RS +37.3%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 7.872,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-06_KORU.png",
+      "alert": "Market long KORU here at CMP (7.842). No DCA, 4H close under 7.777 for stops, TPs above \u2014 TP1 7.96 (1.8R) \u00b7 TP2 8.05 (3.2R) \u00b7 TP3 8.16 (4.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "SKHY",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 135.18,
+      "stop": 132.8,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        140.4,
+        142.9,
+        145.9
+      ],
+      "tp_r": [
+        2.19,
+        3.24,
+        4.5
+      ],
+      "risk_pct": 1.76,
+      "score": 8.63106039541032,
+      "facts": [
+        "4H closed above the 134.46 resistance 3 bars ago and is holding above it, low already retested the level",
+        "level rejected price 11x before the flip",
+        "reclaim bar volume 0.4x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "7d: +8.3% vs BTC -22.7% (RS +31.0%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 134.46,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-06_SKHY.png",
+      "alert": "Market long SKHY here at CMP (135.18). No DCA, 4H close under 132.8 for stops, TPs above \u2014 TP1 140.4 (2.2R) \u00b7 TP2 142.9 (3.2R) \u00b7 TP3 145.9 (4.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "ACT",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 0.010534,
+      "stop": 0.009791,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.01182,
+        0.01294,
+        0.01394
+      ],
+      "tp_r": [
+        1.73,
+        3.24,
+        4.58
+      ],
+      "risk_pct": 7.05,
+      "score": 7.585261692214907,
+      "facts": [
+        "daily close above the 20-day range high 0.010043 (0 day(s) ago) and holding",
+        "range depth 64% \u2192 measured move ~0.013945",
+        "above the 1H/4H/daily 200MA",
+        "7d: +7.7% vs BTC -22.7% (RS +30.5%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 0.010043,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-06_ACT.png",
+      "alert": "Market long ACT here at CMP (0.010534). No DCA, 4H close under 0.009791 for stops, TPs above \u2014 TP1 0.01182 (1.7R) \u00b7 TP2 0.01294 (3.2R) \u00b7 TP3 0.01394 (4.6R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "SNDKSTOCK",
+      "kind": "sr_flip",
+      "score": 8.59,
+      "entry": 106.31,
+      "stop": 105.2
+    },
+    {
+      "symbol": "MRVL",
+      "kind": "sr_flip",
+      "score": 8.52,
+      "entry": 155.07,
+      "stop": 152.7
+    },
+    {
+      "symbol": "PEPE",
+      "kind": "sr_flip",
+      "score": 8.5,
+      "entry": 3.5026e-06,
+      "stop": 3.46e-06
+    },
+    {
+      "symbol": "QQQSTOCK",
+      "kind": "sr_flip",
+      "score": 8.46,
+      "entry": 660.44,
+      "stop": 648.1
+    },
+    {
+      "symbol": "ACT",
+      "kind": "daily_breakout",
+      "score": 7.59,
+      "entry": 0.010534,
+      "stop": 0.009791
+    },
+    {
+      "symbol": "MEME",
+      "kind": "range_low",
+      "score": 6.44,
+      "entry": 0.0004089,
+      "stop": 0.0003771
+    },
+    {
+      "symbol": "CL",
+      "kind": "sr_flip",
+      "score": 6.4,
+      "entry": 83.54,
+      "stop": 82.51
+    }
+  ]
+}

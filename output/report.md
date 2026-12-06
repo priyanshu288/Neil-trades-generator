@@ -1,54 +1,62 @@
-# Neil-style setups — 2026-12-05
+# Neil-style setups — 2026-12-06
 
-**BTC context:** BTC below its 4H 50MA and pressing recent lows — Neil sits on hands here; scalp-size only. (3d -26.7%)
+**BTC context:** BTC below its 4H 50MA and pressing recent lows — Neil sits on hands here; scalp-size only. (3d -11.6%)
 
-Scanned 167 USDT perps; 3 raw setups; showing top 3.
+Scanned 125 USDT perps; 11 raw setups; showing top 3.
 
-## 1. STRK — Daily range breakout  (score 8.3)
+## 1. KORU — 4H SR flip / retest  (score 8.8)
 
-> Market long STRK here at CMP (0.0478). No DCA, 4H close under 0.04307 for stops, TPs above — TP1 0.05983 (2.5R) · TP2 0.06589 (3.8R) · TP3 0.07251 (5.2R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+> Market long KORU here at CMP (7.842). No DCA, 4H close under 7.777 for stops, TPs above — TP1 7.96 (1.8R) · TP2 8.05 (3.2R) · TP3 8.16 (4.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 9.90% · TP1 2.5R · TP2 3.8R · TP3 5.2R
-
-Why it qualifies:
-- daily close above the 20-day range high 0.04418 (0 day(s) ago) and holding
-- range depth 81% → measured move ~0.06393
-- above the 1H/4H/daily 200MA
-- 7d: +58.8% vs BTC -27.1% (RS +85.9%)
-- BTC is weak — treat as scalp size until it stabilises
-
-![chart](output/charts/2026-12-05_STRK.png)
-
-## 2. INIT — 4H SR flip / retest  (score 6.9)
-
-> Market long INIT here at CMP (0.10377). No DCA, 4H close under 0.1018 for stops, TPs above — TP1 0.1073 (1.8R) · TP2 0.1146 (5.5R) · TP3 0.123 (9.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
-
-Risk to stop: 1.90% · TP1 1.8R · TP2 5.5R · TP3 9.8R
+Risk to stop: 0.83% · TP1 1.8R · TP2 3.2R · TP3 4.9R
 
 Why it qualifies:
-- 4H closed above the 0.10304 resistance 14 bars ago and is holding above it, low already retested the level
+- 4H closed above the 7.872 resistance 2 bars ago and is holding above it, low already retested the level
 - level rejected price 5x before the flip
-- reclaim bar volume 1.4x the 20-bar average
-- above the 1H/daily 200MA
-- still under the 4H 200MA
-- 7d: +22.8% vs BTC -27.1% (RS +49.9%)
+- reclaim bar volume 0.2x the 20-bar average
+- above the 1H/4H 200MA
+- 7d: +14.6% vs BTC -22.7% (RS +37.3%)
 - BTC is weak — treat as scalp size until it stabilises
 
-![chart](output/charts/2026-12-05_INIT.png)
+![chart](output/charts/2026-12-06_KORU.png)
 
-## 3. SILVER — 4H compression breakout  (score 4.9)
+## 2. SKHY — 4H SR flip / retest  (score 8.6)
 
-> Market long SILVER here at CMP (46.14). No DCA, 4H close under 44.06 for stops, TPs above — TP1 49.11 (1.4R) · TP2 52.36 (3.0R) · TP3 58.36 (5.9R). Once TP1 hits, stops to BE. 4H compression should break to the upside imo — aiming to hit this breakout.
+> Market long SKHY here at CMP (135.18). No DCA, 4H close under 132.8 for stops, TPs above — TP1 140.4 (2.2R) · TP2 142.9 (3.2R) · TP3 145.9 (4.5R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 4.51% · TP1 1.4R · TP2 3.0R · TP3 5.9R
+Risk to stop: 1.76% · TP1 2.2R · TP2 3.2R · TP3 4.5R
 
 Why it qualifies:
-- 30-bar 4H box 42.33–46.92 (10.8% wide) after a 23% impulse
-- ATR% at the 33th percentile of the last 120 bars — coiled
-- price in the top 16% of the box, above the 4H 20/50MA; measured move ~50.95
-- above the 1H 200MA
-- still under the 4H/daily 200MA
-- 7d: +5.3% vs BTC -27.1% (RS +32.4%)
+- 4H closed above the 134.46 resistance 3 bars ago and is holding above it, low already retested the level
+- level rejected price 11x before the flip
+- reclaim bar volume 0.4x the 20-bar average
+- above the 1H/4H 200MA
+- 7d: +8.3% vs BTC -22.7% (RS +31.0%)
 - BTC is weak — treat as scalp size until it stabilises
 
-![chart](output/charts/2026-12-05_SILVER.png)
+![chart](output/charts/2026-12-06_SKHY.png)
+
+## 3. ACT — Daily range breakout  (score 7.6)
+
+> Market long ACT here at CMP (0.010534). No DCA, 4H close under 0.009791 for stops, TPs above — TP1 0.01182 (1.7R) · TP2 0.01294 (3.2R) · TP3 0.01394 (4.6R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+
+Risk to stop: 7.05% · TP1 1.7R · TP2 3.2R · TP3 4.6R
+
+Why it qualifies:
+- daily close above the 20-day range high 0.010043 (0 day(s) ago) and holding
+- range depth 64% → measured move ~0.013945
+- above the 1H/4H/daily 200MA
+- 7d: +7.7% vs BTC -22.7% (RS +30.5%)
+- BTC is weak — treat as scalp size until it stabilises
+
+![chart](output/charts/2026-12-06_ACT.png)
+
+## Watchlist (next in line)
+
+- SNDKSTOCK — sr_flip (score 8.59)
+- MRVL — sr_flip (score 8.52)
+- PEPE — sr_flip (score 8.5)
+- QQQSTOCK — sr_flip (score 8.46)
+- ACT — daily_breakout (score 7.59)
+- MEME — range_low (score 6.44)
+- CL — sr_flip (score 6.4)
