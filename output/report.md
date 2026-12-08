@@ -1,63 +1,57 @@
-# Neil-style setups — 2026-12-06
+# Neil-style setups — 2026-12-08
 
-**BTC context:** BTC below its 4H 50MA and pressing recent lows — Neil sits on hands here; scalp-size only. (3d -11.5%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +6.2%)
 
-Scanned 125 USDT perps; 8 raw setups; showing top 3.
+Scanned 159 USDT perps; 7 raw setups; showing top 3.
 
-## 1. SKHY — 4H SR flip / retest  (score 8.6)
+## 1. SQQQ — 4H SR flip / retest  (score 10.1)
 
-> Market long SKHY here at CMP (134.16). No DCA, 4H close under 132.8 for stops, TPs above — TP1 136.3 (1.6R) · TP2 140.4 (4.6R) · TP3 142.9 (6.4R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long SQQQ here at CMP (46.92). No DCA, 4H close under 46.26 for stops, TPs above — TP1 48.1 (1.8R) · TP2 49.26 (3.5R) · TP3 50.63 (5.6R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.01% · TP1 1.6R · TP2 4.6R · TP3 6.4R
+Risk to stop: 1.41% · TP1 1.8R · TP2 3.5R · TP3 5.6R
 
 Why it qualifies:
-- 4H closed above the 134.46 resistance 3 bars ago and is holding above it, low already retested the level
+- 4H closed above the 46.83 resistance 4 bars ago and is holding above it, low already retested the level
 - level rejected price 11x before the flip
-- reclaim bar volume 0.4x the 20-bar average
+- reclaim bar volume 2.3x the 20-bar average
 - above the 1H/4H 200MA
-- 7d: +7.4% vs BTC -22.6% (RS +30.1%)
-- BTC is weak — treat as scalp size until it stabilises
+- 7d: +7.0% vs BTC -22.8% (RS +29.8%)
 
-![chart](output/charts/2026-12-06_SKHY.png)
+![chart](output/charts/2026-12-08_SQQQ.png)
 
-## 2. MRVL — 4H SR flip / retest  (score 8.5)
+## 2. PEPE — 4H SR flip / retest  (score 9.3)
 
-> Market long MRVL here at CMP (154.72). No DCA, 4H close under 152.7 for stops, TPs above — TP1 158.1 (1.7R) · TP2 166 (5.6R) · TP3 170.1 (7.6R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long PEPE here at CMP (3.5886e-06). No DCA, 4H close under 3.505e-06 for stops, TPs above — TP1 3.762e-06 (2.1R) · TP2 3.855e-06 (3.2R) · TP3 3.98e-06 (4.7R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.31% · TP1 1.7R · TP2 5.6R · TP3 7.6R
+Risk to stop: 2.33% · TP1 2.1R · TP2 3.2R · TP3 4.7R
 
 Why it qualifies:
-- 4H closed above the 154.6 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 19x before the flip
-- reclaim bar volume 0.4x the 20-bar average
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +6.8% vs BTC -22.6% (RS +29.4%)
-- BTC is weak — treat as scalp size until it stabilises
+- 4H closed above the 3.5476e-06 resistance 6 bars ago and is holding above it, low already retested the level
+- level rejected price 7x before the flip
+- reclaim bar volume 1.0x the 20-bar average
+- above the 1H/daily 200MA
+- still under the 4H 200MA
+- 7d: -2.3% vs BTC -22.8% (RS +20.5%)
 
-![chart](output/charts/2026-12-06_MRVL.png)
+![chart](output/charts/2026-12-08_PEPE.png)
 
-## 3. MEME — Range-low higher low  (score 6.4)
+## 3. ALGO — Daily range breakout  (score 8.2)
 
-> Market long MEME here at CMP (0.0004077). DCA @ 0.0003943, 4H close under 0.0003771 for stops, TPs above — TP1 0.0004733 (2.1R) · TP2 0.0005097 (3.3R) · TP3 0.0005517 (4.7R). Once TP1 hits, stops to BE. Bottom side of the range, higher low in — playing the rotation back to range highs.
+> Market long ALGO here at CMP (0.10977). No DCA, 4H close under 0.1076 for stops, TPs above — TP1 0.1136 (1.8R) · TP2 0.1169 (3.3R) · TP3 0.1204 (4.9R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
 
-Risk to stop: 7.51% · TP1 2.1R · TP2 3.3R · TP3 4.7R
+Risk to stop: 1.98% · TP1 1.8R · TP2 3.3R · TP3 4.9R
 
 Why it qualifies:
-- 30-day range 0.0002696–0.0007247; price in the bottom 30% of it
-- higher low 0.000381 vs prior low 0.0003147 — range low holding
-- mid-range 0.00049715 and top-quarter 0.000610925 are the rotation targets
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +45.6% vs BTC -22.6% (RS +68.3%)
-- BTC is weak — treat as scalp size until it stabilises
+- daily close above the 20-day range high 0.11037 (3 day(s) ago) and holding
+- range depth 60% → measured move ~0.15164
+- above the 1H/4H/daily 200MA
+- 7d: +35.9% vs BTC -22.8% (RS +58.7%)
 
-![chart](output/charts/2026-12-06_MEME.png)
+![chart](output/charts/2026-12-08_ALGO.png)
 
 ## Watchlist (next in line)
 
-- QQQSTOCK — sr_flip (score 8.48)
-- MEME — range_low (score 6.45)
-- CL — sr_flip (score 6.4)
-- ANTHROPIC — daily_breakout (score 6.1)
-- SILVER — compression (score 5.14)
+- ALGO — daily_breakout (score 8.23)
+- SKR — sr_flip (score 4.61)
+- TRUMP — range_low (score 4.53)
+- EIGEN — range_low (score 0.12)
