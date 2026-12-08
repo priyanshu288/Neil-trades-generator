@@ -1,59 +1,60 @@
 # Neil-style setups — 2026-12-08
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +7.4%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +10.1%)
 
-Scanned 157 USDT perps; 8 raw setups; showing top 3.
+Scanned 150 USDT perps; 30 raw setups; showing top 3.
 
-## 1. PEPE — 4H SR flip / retest  (score 9.3)
+## 1. ZHIPU — 4H SR flip / retest  (score 10.3)
 
-> Market long PEPE here at CMP (3.6198e-06). No DCA, 4H close under 3.548e-06 for stops, TPs above — TP1 3.762e-06 (2.0R) · TP2 3.855e-06 (3.3R) · TP3 3.98e-06 (5.0R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long ZHIPU here at CMP (48.87). No DCA, 4H close under 47.95 for stops, TPs above — TP1 50.75 (2.0R) · TP2 51.67 (3.0R) · TP3 54.2 (5.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.98% · TP1 2.0R · TP2 3.3R · TP3 5.0R
-
-Why it qualifies:
-- 4H closed above the 3.5916e-06 resistance 6 bars ago and is holding above it, low already retested the level
-- level rejected price 7x before the flip
-- reclaim bar volume 1.0x the 20-bar average
-- above the 1H/daily 200MA
-- still under the 4H 200MA
-- 7d: -1.5% vs BTC -22.0% (RS +20.5%)
-
-![chart](output/charts/2026-12-08_PEPE.png)
-
-## 2. GOOGLSTOCK — 4H SR flip / retest  (score 9.3)
-
-> Market long GOOGLSTOCK here at CMP (289.01). No DCA, 4H close under 283.9 for stops, TPs above — TP1 299.2 (2.0R) · TP2 306.3 (3.4R) · TP3 325.8 (7.2R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
-
-Risk to stop: 1.77% · TP1 2.0R · TP2 3.4R · TP3 7.2R
+Risk to stop: 1.88% · TP1 2.0R · TP2 3.0R · TP3 5.8R
 
 Why it qualifies:
-- 4H closed above the 287.41 resistance 9 bars ago and is holding above it, low already retested the level
-- level rejected price 20x before the flip
-- reclaim bar volume 0.1x the 20-bar average
+- 4H closed above the 48.54 resistance 5 bars ago and is holding above it, low already retested the level
+- level rejected price 9x before the flip
+- reclaim bar volume 4.3x the 20-bar average
 - above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: -2.6% vs BTC -22.0% (RS +19.4%)
+- 7d: +13.0% vs BTC -20.8% (RS +33.7%)
 
-![chart](output/charts/2026-12-08_GOOGLSTOCK.png)
+![chart](output/charts/2026-12-08_ZHIPU.png)
 
-## 3. ALGO — Daily range breakout  (score 8.2)
+## 2. ENA — 4H SR flip / retest  (score 9.6)
 
-> Market long ALGO here at CMP (0.11075). No DCA, 4H close under 0.1076 for stops, TPs above — TP1 0.1169 (1.9R) · TP2 0.1204 (3.1R) · TP3 0.1338 (7.3R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+> Market long ENA here at CMP (0.11019). No DCA, 4H close under 0.1072 for stops, TPs above — TP1 0.1154 (1.7R) · TP2 0.119 (3.0R) · TP3 0.1366 (8.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.84% · TP1 1.9R · TP2 3.1R · TP3 7.3R
+Risk to stop: 2.71% · TP1 1.7R · TP2 3.0R · TP3 8.8R
 
 Why it qualifies:
-- daily close above the 20-day range high 0.11037 (3 day(s) ago) and holding
-- range depth 60% → measured move ~0.15164
-- above the 1H/4H/daily 200MA
-- 7d: +37.1% vs BTC -22.0% (RS +59.0%)
+- 4H closed above the 0.10858 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 11x before the flip
+- reclaim bar volume 5.3x the 20-bar average
+- above the 1H 200MA
+- still under the 4H/daily 200MA
+- 7d: +4.6% vs BTC -20.8% (RS +25.4%)
 
-![chart](output/charts/2026-12-08_ALGO.png)
+![chart](output/charts/2026-12-08_ENA.png)
+
+## 3. ESP — Daily range breakout  (score 8.3)
+
+> Market long ESP here at CMP (0.09162). No DCA, 4H close under 0.08473 for stops, TPs above — TP1 0.1046 (1.9R) · TP2 0.1123 (3.0R) · TP3 0.1229 (4.5R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+
+Risk to stop: 7.52% · TP1 1.9R · TP2 3.0R · TP3 4.5R
+
+Why it qualifies:
+- daily close above the 20-day range high 0.08691 (2 day(s) ago) and holding
+- range depth 37% → measured move ~0.11016
+- above the 1H/4H/daily 200MA
+- 7d: +15.2% vs BTC -20.8% (RS +36.0%)
+
+![chart](output/charts/2026-12-08_ESP.png)
 
 ## Watchlist (next in line)
 
-- SILVER — compression (score 6.32)
-- CASHCAT — sr_flip (score 5.28)
-- SKR — sr_flip (score 4.58)
-- TRUMP — range_low (score 4.54)
-- EIGEN — range_low (score 0.06)
+- ESP — daily_breakout (score 8.34)
+- SKR — sr_flip (score 7.8)
+- AAVE — sr_flip (score 7.03)
+- TRX — sr_flip (score 6.75)
+- GOOGLSTOCK — sr_flip (score 6.34)
+- OKB — sr_flip (score 5.59)
+- HYPE — range_low (score 3.88)
