@@ -1,60 +1,62 @@
-# Neil-style setups — 2026-12-08
+# Neil-style setups — 2026-12-10
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +10.1%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +3.6%)
 
-Scanned 150 USDT perps; 28 raw setups; showing top 3.
+Scanned 165 USDT perps; 56 raw setups; showing top 3.
 
-## 1. ZHIPU — 4H SR flip / retest  (score 10.3)
+## 1. MUSTOCK — 4H SR flip / retest  (score 9.9)
 
-> Market long ZHIPU here at CMP (48.78). No DCA, 4H close under 47.95 for stops, TPs above — TP1 50.75 (2.4R) · TP2 51.67 (3.5R) · TP3 54.2 (6.5R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long MUSTOCK here at CMP (725.88). No DCA, 4H close under 715.3 for stops, TPs above — TP1 741.2 (1.4R) · TP2 757.9 (3.0R) · TP3 791 (6.2R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.70% · TP1 2.4R · TP2 3.5R · TP3 6.5R
+Risk to stop: 1.46% · TP1 1.4R · TP2 3.0R · TP3 6.2R
 
 Why it qualifies:
-- 4H closed above the 48.54 resistance 5 bars ago and is holding above it, low already retested the level
-- level rejected price 9x before the flip
+- 4H closed above the 723.99 resistance 4 bars ago and is holding above it, low already retested the level
+- level rejected price 8x before the flip
 - reclaim bar volume 4.3x the 20-bar average
 - above the 1H/4H 200MA
-- 7d: +12.8% vs BTC -20.8% (RS +33.5%)
+- still under the daily 200MA
+- 7d: -1.3% vs BTC -12.9% (RS +11.7%)
 
-![chart](output/charts/2026-12-08_ZHIPU.png)
+![chart](output/charts/2026-12-10_MUSTOCK.png)
 
-## 2. ENA — 4H SR flip / retest  (score 9.6)
+## 2. MU — 4H SR flip / retest  (score 9.9)
 
-> Market long ENA here at CMP (0.10971). No DCA, 4H close under 0.1072 for stops, TPs above — TP1 0.1136 (1.6R) · TP2 0.119 (3.7R) · TP3 0.1221 (4.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long MU here at CMP (725.83). No DCA, 4H close under 715.3 for stops, TPs above — TP1 741.7 (1.5R) · TP2 758.1 (3.1R) · TP3 792 (6.3R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.29% · TP1 1.6R · TP2 3.7R · TP3 4.9R
+Risk to stop: 1.45% · TP1 1.5R · TP2 3.1R · TP3 6.3R
 
 Why it qualifies:
-- 4H closed above the 0.10858 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 11x before the flip
+- 4H closed above the 724.02 resistance 4 bars ago and is holding above it, low already retested the level
+- level rejected price 9x before the flip
 - reclaim bar volume 5.3x the 20-bar average
-- above the 1H 200MA
-- still under the 4H/daily 200MA
-- 7d: +4.1% vs BTC -20.8% (RS +24.9%)
+- above the 1H/4H 200MA
+- still under the daily 200MA
+- 7d: -1.3% vs BTC -12.9% (RS +11.7%)
 
-![chart](output/charts/2026-12-08_ENA.png)
+![chart](output/charts/2026-12-10_MU.png)
 
-## 3. ESP — Daily range breakout  (score 8.3)
+## 3. TRUMP — Range-low higher low  (score 3.7)
 
-> Market long ESP here at CMP (0.09156). No DCA, 4H close under 0.08473 for stops, TPs above — TP1 0.1046 (1.9R) · TP2 0.1123 (3.0R) · TP3 0.1229 (4.6R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+> Market long TRUMP here at CMP (0.763). DCA @ 0.7408, 4H close under 0.7114 for stops, TPs above — TP1 0.877 (2.2R) · TP2 0.9805 (4.2R) · TP3 1.112 (6.8R). Once TP1 hits, stops to BE. Bottom side of the range, higher low in — playing the rotation back to range highs.
 
-Risk to stop: 7.46% · TP1 1.9R · TP2 3.0R · TP3 4.6R
+Risk to stop: 6.76% · TP1 2.2R · TP2 4.2R · TP3 6.8R
 
 Why it qualifies:
-- daily close above the 20-day range high 0.08691 (2 day(s) ago) and holding
-- range depth 37% → measured move ~0.11016
-- above the 1H/4H/daily 200MA
-- 7d: +15.1% vs BTC -20.8% (RS +35.9%)
+- 30-day range 0.6244–1.167; price in the bottom 26% of it
+- higher low 0.7186 vs prior low 0.7174 — range low holding
+- mid-range 0.8957 and top-quarter 1.03135 are the rotation targets
+- still under the 1H/4H/daily 200MA
+- 7d: -1.6% vs BTC -12.9% (RS +11.4%)
 
-![chart](output/charts/2026-12-08_ESP.png)
+![chart](output/charts/2026-12-10_TRUMP.png)
 
 ## Watchlist (next in line)
 
-- AZTEC — sr_flip (score 8.47)
-- ESP — daily_breakout (score 8.34)
-- AAVE — sr_flip (score 7.01)
-- TRX — sr_flip (score 6.76)
-- GOOGLSTOCK — sr_flip (score 6.33)
-- OKB — sr_flip (score 5.6)
-- HYPE — range_low (score 3.88)
+- SKHYNIXSTOCK — sr_flip (score 9.69)
+- SPCXSTOCK — sr_flip (score 9.63)
+- OPENAI — sr_flip (score 9.61)
+- SKHYSTOCK — sr_flip (score 9.59)
+- SKHY — sr_flip (score 9.52)
+- LITE — sr_flip (score 9.15)
+- KORU — sr_flip (score 9.0)
