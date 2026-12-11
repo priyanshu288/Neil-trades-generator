@@ -1,63 +1,61 @@
-# Neil-style setups — 2026-12-10
+# Neil-style setups — 2026-12-11
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +3.9%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -2.0%)
 
-Scanned 167 USDT perps; 58 raw setups; showing top 3.
+Scanned 161 USDT perps; 17 raw setups; showing top 3.
 
-## 1. MUSTOCK — 4H SR flip / retest  (score 9.9)
+## 1. SPCX — 4H SR flip / retest  (score 9.0)
 
-> Market long MUSTOCK here at CMP (725.55). No DCA, 4H close under 715.3 for stops, TPs above — TP1 741.2 (1.5R) · TP2 757.9 (3.2R) · TP3 791 (6.4R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long SPCX here at CMP (136.81). No DCA, 4H close under 135.5 for stops, TPs above — TP1 139.1 (1.8R) · TP2 141 (3.2R) · TP3 145.7 (6.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.41% · TP1 1.5R · TP2 3.2R · TP3 6.4R
+Risk to stop: 0.96% · TP1 1.8R · TP2 3.2R · TP3 6.8R
 
 Why it qualifies:
-- 4H closed above the 723.99 resistance 4 bars ago and is holding above it, low already retested the level
-- level rejected price 8x before the flip
-- reclaim bar volume 4.3x the 20-bar average
+- 4H closed above the 137.24 resistance 11 bars ago and is holding above it, low already retested the level
+- level rejected price 14x before the flip
+- reclaim bar volume 4.5x the 20-bar average
 - above the 1H/4H 200MA
 - still under the daily 200MA
-- 7d: -1.3% vs BTC -12.7% (RS +11.4%)
+- 7d: +1.3% vs BTC -8.7% (RS +10.1%)
 
-![chart](output/charts/2026-12-10_MUSTOCK.png)
+![chart](output/charts/2026-12-11_SPCX.png)
 
-## 2. MU — 4H SR flip / retest  (score 9.9)
+## 2. SPCXSTOCK — 4H SR flip / retest  (score 9.0)
 
-> Market long MU here at CMP (725.73). No DCA, 4H close under 715.3 for stops, TPs above — TP1 741.7 (1.5R) · TP2 758.1 (3.1R) · TP3 792 (6.3R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long SPCXSTOCK here at CMP (136.81). No DCA, 4H close under 135.5 for stops, TPs above — TP1 139.1 (1.8R) · TP2 141 (3.2R) · TP3 145.6 (6.7R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.44% · TP1 1.5R · TP2 3.1R · TP3 6.3R
+Risk to stop: 0.96% · TP1 1.8R · TP2 3.2R · TP3 6.7R
 
 Why it qualifies:
-- 4H closed above the 724.02 resistance 4 bars ago and is holding above it, low already retested the level
-- level rejected price 9x before the flip
-- reclaim bar volume 5.3x the 20-bar average
+- 4H closed above the 137.2 resistance 11 bars ago and is holding above it, low already retested the level
+- level rejected price 14x before the flip
+- reclaim bar volume 4.8x the 20-bar average
 - above the 1H/4H 200MA
 - still under the daily 200MA
-- 7d: -1.3% vs BTC -12.7% (RS +11.4%)
+- 7d: +1.3% vs BTC -8.7% (RS +10.1%)
 
-![chart](output/charts/2026-12-10_MU.png)
+![chart](output/charts/2026-12-11_SPCXSTOCK.png)
 
-## 3. TRUMP — Range-low higher low  (score 4.7)
+## 3. FIGHT — Daily range breakout  (score 8.5)
 
-> Market long TRUMP here at CMP (0.7643). DCA @ 0.7414, 4H close under 0.7114 for stops, TPs above — TP1 0.877 (2.1R) · TP2 0.9805 (4.1R) · TP3 1.112 (6.6R). Once TP1 hits, stops to BE. Bottom side of the range, higher low in — playing the rotation back to range highs.
+> Market long FIGHT here at CMP (0.031721). No DCA, 4H close under 0.03014 for stops, TPs above — TP1 0.03456 (1.8R) · TP2 0.03678 (3.2R) · TP3 0.03946 (4.9R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
 
-Risk to stop: 6.92% · TP1 2.1R · TP2 4.1R · TP3 6.6R
+Risk to stop: 4.98% · TP1 1.8R · TP2 3.2R · TP3 4.9R
 
 Why it qualifies:
-- 30-day range 0.6244–1.167; price in the bottom 26% of it
-- higher low 0.7186 vs prior low 0.7174 — range low holding
-- mid-range 0.8957 and top-quarter 1.03135 are the rotation targets
-- above the 1H 200MA
-- still under the 4H/daily 200MA
-- 7d: -1.4% vs BTC -12.7% (RS +11.3%)
+- daily close above the 20-day range high 0.030914 (1 day(s) ago) and holding
+- range depth 1051% → measured move ~0.059142
+- above the 1H/4H/daily 200MA
+- 7d: +44.6% vs BTC -8.7% (RS +53.3%)
 
-![chart](output/charts/2026-12-10_TRUMP.png)
+![chart](output/charts/2026-12-11_FIGHT.png)
 
 ## Watchlist (next in line)
 
-- SKHYNIXSTOCK — sr_flip (score 9.69)
-- OPENAI — sr_flip (score 9.64)
-- SPCXSTOCK — sr_flip (score 9.61)
-- SKHYSTOCK — sr_flip (score 9.6)
-- SKHY — sr_flip (score 9.53)
-- LITE — sr_flip (score 9.15)
-- KORU — sr_flip (score 9.0)
+- NG — sr_flip (score 8.21)
+- MINIMAX — daily_breakout (score 7.84)
+- APE — sr_flip (score 7.71)
+- IBMSTOCK — daily_breakout (score 6.95)
+- XMR — range_low (score 4.0)
+- LTC — range_low (score 3.86)
+- HYPE — range_low (score 3.17)
