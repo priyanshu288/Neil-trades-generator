@@ -1,169 +1,169 @@
 {
-  "date": "2026-12-11",
-  "generated_utc": "2026-12-11T06:15:32+00:00",
-  "universe_size": 161,
-  "scanned": 159,
+  "date": "2026-12-12",
+  "generated_utc": "2026-12-12T05:51:08+00:00",
+  "universe_size": 156,
+  "scanned": 154,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": -2.32,
-    "last": 46485.5
+    "change_3d_pct": -1.55,
+    "last": 47496.6
   },
   "setups": [
-    {
-      "symbol": "PEPE",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 3.6108e-06,
-      "stop": 3.548e-06,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        3.723e-06,
-        3.815e-06,
-        3.98e-06
-      ],
-      "tp_r": [
-        1.79,
-        3.25,
-        5.88
-      ],
-      "risk_pct": 1.74,
-      "score": 8.502586160756982,
-      "facts": [
-        "4H closed above the 3.5916e-06 resistance 18 bars ago and is holding above it, low already retested the level",
-        "level rejected price 7x before the flip",
-        "reclaim bar volume 0.7x the 20-bar average",
-        "above the 1H/daily 200MA",
-        "still under the 4H 200MA",
-        "7d: +12.5% vs BTC -9.0% (RS +21.5%)"
-      ],
-      "chart_tf": "4h",
-      "level": 3.5916e-06,
-      "source": "okx",
-      "extra": {},
-      "chart": "output/charts/2026-12-11_PEPE.png",
-      "alert": "Market long PEPE here at CMP (3.6108e-06). No DCA, 4H close under 3.548e-06 for stops, TPs above \u2014 TP1 3.723e-06 (1.8R) \u00b7 TP2 3.815e-06 (3.2R) \u00b7 TP3 3.98e-06 (5.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
     {
       "symbol": "FIGHT",
       "kind": "daily_breakout",
       "label": "Daily range breakout",
-      "entry": 0.032,
+      "entry": 0.03095,
       "stop": 0.03014,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.03534,
-        0.03795,
-        0.04111
+        0.0324,
+        0.03354,
+        0.03949
       ],
       "tp_r": [
-        1.8,
+        1.79,
         3.2,
-        4.9
+        10.54
       ],
-      "risk_pct": 5.81,
-      "score": 8.45535061963341,
+      "risk_pct": 2.62,
+      "score": 8.332356351512216,
       "facts": [
-        "daily close above the 20-day range high 0.030914 (1 day(s) ago) and holding",
+        "daily close above the 20-day range high 0.030914 (2 day(s) ago) and holding",
         "range depth 1051% \u2192 measured move ~0.059142",
         "above the 1H/4H/daily 200MA",
-        "7d: +45.8% vs BTC -9.0% (RS +54.9%)"
+        "7d: +40.3% vs BTC +9.3% (RS +30.9%)"
       ],
       "chart_tf": "4h",
       "level": 0.030914,
       "source": "gate",
       "extra": {},
-      "chart": "output/charts/2026-12-11_FIGHT.png",
-      "alert": "Market long FIGHT here at CMP (0.032). No DCA, 4H close under 0.03014 for stops, TPs above \u2014 TP1 0.03534 (1.8R) \u00b7 TP2 0.03795 (3.2R) \u00b7 TP3 0.04111 (4.9R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "chart": "output/charts/2026-12-12_FIGHT.png",
+      "alert": "Market long FIGHT here at CMP (0.03095). No DCA, 4H close under 0.03014 for stops, TPs above \u2014 TP1 0.0324 (1.8R) \u00b7 TP2 0.03354 (3.2R) \u00b7 TP3 0.03949 (10.5R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
     },
     {
-      "symbol": "NG",
+      "symbol": "AVGOSTOCK",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 3.525,
-      "stop": 3.468,
+      "entry": 351.81,
+      "stop": 343.9,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        3.647,
-        3.735,
-        3.805
+        373.3,
+        384.3,
+        408.1
       ],
       "tp_r": [
-        2.14,
-        3.68,
-        4.91
+        2.72,
+        4.11,
+        7.12
       ],
-      "risk_pct": 1.62,
-      "score": 8.241732240593297,
+      "risk_pct": 2.25,
+      "score": 7.964983548745323,
       "facts": [
-        "4H closed above the 3.511 resistance 4 bars ago and is holding above it, low already retested the level",
-        "level rejected price 12x before the flip",
-        "reclaim bar volume 2.0x the 20-bar average",
-        "above the 1H/daily 200MA",
-        "still under the 4H 200MA",
-        "7d: -3.4% vs BTC -9.0% (RS +5.6%)"
+        "4H closed above the 348.13 resistance 4 bars ago and is holding above it, low already retested the level",
+        "level rejected price 10x before the flip",
+        "reclaim bar volume 1.4x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +11.3% vs BTC +9.3% (RS +2.0%)"
       ],
       "chart_tf": "4h",
-      "level": 3.511,
-      "source": "okx",
+      "level": 348.13,
+      "source": "mexc",
       "extra": {},
-      "chart": "output/charts/2026-12-11_NG.png",
-      "alert": "Market long NG here at CMP (3.525). No DCA, 4H close under 3.468 for stops, TPs above \u2014 TP1 3.647 (2.1R) \u00b7 TP2 3.735 (3.7R) \u00b7 TP3 3.805 (4.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-12-12_AVGOSTOCK.png",
+      "alert": "Market long AVGOSTOCK here at CMP (351.81). No DCA, 4H close under 343.9 for stops, TPs above \u2014 TP1 373.3 (2.7R) \u00b7 TP2 384.3 (4.1R) \u00b7 TP3 408.1 (7.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "AVGO",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 351.76,
+      "stop": 343.9,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        373.3,
+        384.3,
+        408.5
+      ],
+      "tp_r": [
+        2.74,
+        4.14,
+        7.22
+      ],
+      "risk_pct": 2.23,
+      "score": 7.84098027509194,
+      "facts": [
+        "4H closed above the 348.08 resistance 4 bars ago and is holding above it, low already retested the level",
+        "level rejected price 10x before the flip",
+        "reclaim bar volume 1.4x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +11.4% vs BTC +9.3% (RS +2.1%)"
+      ],
+      "chart_tf": "4h",
+      "level": 348.08,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-12_AVGO.png",
+      "alert": "Market long AVGO here at CMP (351.76). No DCA, 4H close under 343.9 for stops, TPs above \u2014 TP1 373.3 (2.7R) \u00b7 TP2 384.3 (4.1R) \u00b7 TP3 408.5 (7.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     }
   ],
   "watchlist": [
     {
-      "symbol": "APE",
+      "symbol": "MUSTOCK",
+      "kind": "sr_flip",
+      "score": 7.76,
+      "entry": 762.72,
+      "stop": 746.0
+    },
+    {
+      "symbol": "MU",
       "kind": "sr_flip",
       "score": 7.71,
-      "entry": 0.04965,
-      "stop": 0.04876
+      "entry": 762.75,
+      "stop": 746.1
     },
     {
       "symbol": "SPCX",
-      "kind": "ma_retest",
-      "score": 7.36,
-      "entry": 136.48,
-      "stop": 132.3
+      "kind": "sr_flip",
+      "score": 7.0,
+      "entry": 144.47,
+      "stop": 141.6
     },
     {
       "symbol": "SPCXSTOCK",
-      "kind": "ma_retest",
-      "score": 7.3,
-      "entry": 136.44,
-      "stop": 132.3
+      "kind": "sr_flip",
+      "score": 6.87,
+      "entry": 144.44,
+      "stop": 141.6
     },
     {
-      "symbol": "LTC",
-      "kind": "range_low",
-      "score": 3.87,
-      "entry": 36.54,
-      "stop": 33.92
+      "symbol": "UNITREE",
+      "kind": "sr_flip",
+      "score": 6.8,
+      "entry": 111.93,
+      "stop": 109.9
     },
     {
-      "symbol": "HYPE",
-      "kind": "range_low",
-      "score": 3.18,
-      "entry": 59.101,
-      "stop": 56.6
+      "symbol": "MUU",
+      "kind": "sr_flip",
+      "score": 6.77,
+      "entry": 13.86,
+      "stop": 13.71
     },
     {
-      "symbol": "ETH",
-      "kind": "range_low",
-      "score": 3.04,
-      "entry": 1440.7,
-      "stop": 1387.0
-    },
-    {
-      "symbol": "AKE",
-      "kind": "range_low",
-      "score": 2.65,
-      "entry": 0.000546,
-      "stop": 0.0005036
+      "symbol": "ZHIPU",
+      "kind": "daily_breakout",
+      "score": 6.76,
+      "entry": 55.37,
+      "stop": 52.97
     }
   ]
 }
