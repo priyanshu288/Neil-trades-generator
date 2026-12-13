@@ -1,61 +1,60 @@
-# Neil-style setups — 2026-12-12
+# Neil-style setups — 2026-12-13
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -1.6%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -1.0%)
 
-Scanned 154 USDT perps; 29 raw setups; showing top 3.
+Scanned 108 USDT perps; 35 raw setups; showing top 3.
 
-## 1. AVGOSTOCK — 4H SR flip / retest  (score 8.0)
+## 1. ALLO — 4H SR flip / retest  (score 9.1)
 
-> Market long AVGOSTOCK here at CMP (352.09). No DCA, 4H close under 343.9 for stops, TPs above — TP1 373.3 (2.6R) · TP2 384.7 (4.0R) · TP3 408.1 (6.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long ALLO here at CMP (0.1392). No DCA, 4H close under 0.1366 for stops, TPs above — TP1 0.1451 (2.3R) · TP2 0.1512 (4.6R) · TP3 0.158 (7.2R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.33% · TP1 2.6R · TP2 4.0R · TP3 6.8R
+Risk to stop: 1.87% · TP1 2.3R · TP2 4.6R · TP3 7.2R
 
 Why it qualifies:
-- 4H closed above the 348.13 resistance 4 bars ago and is holding above it, low already retested the level
-- level rejected price 10x before the flip
-- reclaim bar volume 1.4x the 20-bar average
+- 4H closed above the 0.13828 resistance 3 bars ago and is holding above it, low already retested the level
+- level rejected price 3x before the flip
+- reclaim bar volume 0.1x the 20-bar average
 - above the 1H/4H 200MA
 - still under the daily 200MA
-- 7d: +11.4% vs BTC +9.3% (RS +2.1%)
+- 7d: +49.9% vs BTC +6.6% (RS +43.3%)
 
-![chart](output/charts/2026-12-12_AVGOSTOCK.png)
+![chart](output/charts/2026-12-13_ALLO.png)
 
-## 2. AVGO — 4H SR flip / retest  (score 7.8)
+## 2. FIGHT — Daily range breakout  (score 7.9)
 
-> Market long AVGO here at CMP (352.02). No DCA, 4H close under 343.9 for stops, TPs above — TP1 373.3 (2.6R) · TP2 384.6 (4.0R) · TP3 408.5 (7.0R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long FIGHT here at CMP (0.0329). No DCA, 4H close under 0.03014 for stops, TPs above — TP1 0.03949 (2.4R) · TP2 0.04335 (3.8R) · TP3 0.05914 (9.5R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
 
-Risk to stop: 2.31% · TP1 2.6R · TP2 4.0R · TP3 7.0R
-
-Why it qualifies:
-- 4H closed above the 348.08 resistance 4 bars ago and is holding above it, low already retested the level
-- level rejected price 10x before the flip
-- reclaim bar volume 1.4x the 20-bar average
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +11.5% vs BTC +9.3% (RS +2.2%)
-
-![chart](output/charts/2026-12-12_AVGO.png)
-
-## 3. ZHIPU — Daily range breakout  (score 6.7)
-
-> Market long ZHIPU here at CMP (55.4). No DCA, 4H close under 52.97 for stops, TPs above — TP1 60.15 (1.9R) · TP2 62.95 (3.1R) · TP3 67.01 (4.8R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
-
-Risk to stop: 4.39% · TP1 1.9R · TP2 3.1R · TP3 4.8R
+Risk to stop: 8.39% · TP1 2.4R · TP2 3.8R · TP3 9.5R
 
 Why it qualifies:
-- daily close above the 20-day range high 54.33 (1 day(s) ago) and holding
-- range depth 69% → measured move ~76.49
-- above the 1H/4H 200MA
-- 7d: +23.8% vs BTC +9.3% (RS +14.4%)
+- daily close above the 20-day range high 0.030914 (3 day(s) ago) and holding
+- range depth 1051% → measured move ~0.059142
+- above the 1H/4H/daily 200MA
+- 7d: +61.7% vs BTC +6.6% (RS +55.1%)
+- already 62% up on the week — extended, size down or wait for a deeper pullback
 
-![chart](output/charts/2026-12-12_ZHIPU.png)
+![chart](output/charts/2026-12-13_FIGHT.png)
+
+## 3. PONS — Daily range breakout  (score 7.7)
+
+> Market long PONS here at CMP (0.14832). No DCA, 4H close under 0.1432 for stops, TPs above — TP1 0.1606 (2.4R) · TP2 0.1663 (3.5R) · TP3 0.2044 (10.9R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
+
+Risk to stop: 3.45% · TP1 2.4R · TP2 3.5R · TP3 10.9R
+
+Why it qualifies:
+- daily close above the 20-day range high 0.14697 (1 day(s) ago) and holding
+- range depth 114% → measured move ~0.22518
+- above the 1H/4H 200MA
+- 7d: +58.9% vs BTC +6.6% (RS +52.2%)
+
+![chart](output/charts/2026-12-13_PONS.png)
 
 ## Watchlist (next in line)
 
-- MU — sr_flip (score 7.73)
-- SPCX — sr_flip (score 7.01)
-- SPCXSTOCK — sr_flip (score 6.89)
-- MUU — sr_flip (score 6.81)
-- UNITREE — sr_flip (score 6.76)
-- ZHIPU — daily_breakout (score 6.75)
-- CETUS — sr_flip (score 5.65)
+- SWARMS — sr_flip (score 7.56)
+- OPENAI — daily_breakout (score 7.5)
+- CORE — sr_flip (score 7.03)
+- TRX — sr_flip (score 6.12)
+- SPCX — compression (score 5.47)
+- SPCXSTOCK — compression (score 5.33)
+- CETUS — sr_flip (score 5.04)

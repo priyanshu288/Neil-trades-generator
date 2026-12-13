@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-13",
+  "generated_utc": "2026-12-13T04:21:39+00:00",
+  "universe_size": 110,
+  "scanned": 108,
+  "btc": {
+    "trend": "chop",
+    "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
+    "above_4h_200": false,
+    "change_3d_pct": -1.05,
+    "last": 47943.5
+  },
+  "setups": [
+    {
+      "symbol": "ALLO",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 0.1392,
+      "stop": 0.1366,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.1451,
+        0.1512,
+        0.158
+      ],
+      "tp_r": [
+        2.27,
+        4.62,
+        7.23
+      ],
+      "risk_pct": 1.87,
+      "score": 9.140344055097433,
+      "facts": [
+        "4H closed above the 0.13828 resistance 3 bars ago and is holding above it, low already retested the level",
+        "level rejected price 3x before the flip",
+        "reclaim bar volume 0.1x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +49.9% vs BTC +6.6% (RS +43.3%)"
+      ],
+      "chart_tf": "4h",
+      "level": 0.13828,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-13_ALLO.png",
+      "alert": "Market long ALLO here at CMP (0.1392). No DCA, 4H close under 0.1366 for stops, TPs above \u2014 TP1 0.1451 (2.3R) \u00b7 TP2 0.1512 (4.6R) \u00b7 TP3 0.158 (7.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "FIGHT",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 0.0329,
+      "stop": 0.03014,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.03949,
+        0.04335,
+        0.05914
+      ],
+      "tp_r": [
+        2.39,
+        3.79,
+        9.51
+      ],
+      "risk_pct": 8.39,
+      "score": 7.889237137323818,
+      "facts": [
+        "daily close above the 20-day range high 0.030914 (3 day(s) ago) and holding",
+        "range depth 1051% \u2192 measured move ~0.059142",
+        "above the 1H/4H/daily 200MA",
+        "7d: +61.7% vs BTC +6.6% (RS +55.1%)",
+        "already 62% up on the week \u2014 extended, size down or wait for a deeper pullback"
+      ],
+      "chart_tf": "4h",
+      "level": 0.030914,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-13_FIGHT.png",
+      "alert": "Market long FIGHT here at CMP (0.0329). No DCA, 4H close under 0.03014 for stops, TPs above \u2014 TP1 0.03949 (2.4R) \u00b7 TP2 0.04335 (3.8R) \u00b7 TP3 0.05914 (9.5R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    },
+    {
+      "symbol": "PONS",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 0.14832,
+      "stop": 0.1432,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.1606,
+        0.1663,
+        0.2044
+      ],
+      "tp_r": [
+        2.4,
+        3.51,
+        10.95
+      ],
+      "risk_pct": 3.45,
+      "score": 7.694933954112724,
+      "facts": [
+        "daily close above the 20-day range high 0.14697 (1 day(s) ago) and holding",
+        "range depth 114% \u2192 measured move ~0.22518",
+        "above the 1H/4H 200MA",
+        "7d: +58.9% vs BTC +6.6% (RS +52.2%)"
+      ],
+      "chart_tf": "4h",
+      "level": 0.14697,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-13_PONS.png",
+      "alert": "Market long PONS here at CMP (0.14832). No DCA, 4H close under 0.1432 for stops, TPs above \u2014 TP1 0.1606 (2.4R) \u00b7 TP2 0.1663 (3.5R) \u00b7 TP3 0.2044 (10.9R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "SWARMS",
+      "kind": "sr_flip",
+      "score": 7.56,
+      "entry": 0.006648,
+      "stop": 0.006491
+    },
+    {
+      "symbol": "OPENAI",
+      "kind": "daily_breakout",
+      "score": 7.5,
+      "entry": 1413.97,
+      "stop": 1333.0
+    },
+    {
+      "symbol": "CORE",
+      "kind": "sr_flip",
+      "score": 7.03,
+      "entry": 0.005854,
+      "stop": 0.005725
+    },
+    {
+      "symbol": "TRX",
+      "kind": "sr_flip",
+      "score": 6.12,
+      "entry": 0.27386,
+      "stop": 0.2689
+    },
+    {
+      "symbol": "SPCX",
+      "kind": "compression",
+      "score": 5.47,
+      "entry": 144.72,
+      "stop": 134.8
+    },
+    {
+      "symbol": "SPCXSTOCK",
+      "kind": "compression",
+      "score": 5.33,
+      "entry": 144.73,
+      "stop": 134.8
+    },
+    {
+      "symbol": "CETUS",
+      "kind": "sr_flip",
+      "score": 5.04,
+      "entry": 0.01343,
+      "stop": 0.01311
+    }
+  ]
+}
