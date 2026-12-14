@@ -1,169 +1,169 @@
 {
   "date": "2026-12-14",
-  "generated_utc": "2026-12-14T03:47:28+00:00",
+  "generated_utc": "2026-12-14T04:02:33+00:00",
   "universe_size": 125,
   "scanned": 123,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": 1.69,
-    "last": 47413.8
+    "change_3d_pct": 1.55,
+    "last": 47349.0
   },
   "setups": [
     {
       "symbol": "PIEVERSE",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 4.9188,
+      "entry": 4.9174,
       "stop": 4.817,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
         5.191,
         5.399,
-        5.541
+        5.539
       ],
       "tp_r": [
-        2.67,
-        4.72,
-        6.11
+        2.73,
+        4.8,
+        6.19
       ],
-      "risk_pct": 2.07,
-      "score": 9.407004204205093,
+      "risk_pct": 2.04,
+      "score": 9.40682757530478,
       "facts": [
         "4H closed above the 4.8763 resistance 3 bars ago and is holding above it, low already retested the level",
         "level rejected price 1x before the flip",
         "reclaim bar volume 1.2x the 20-bar average",
         "above the 1H/4H/daily 200MA",
-        "7d: +35.5% vs BTC -0.9% (RS +36.4%)"
+        "7d: +35.5% vs BTC -1.0% (RS +36.5%)"
       ],
       "chart_tf": "4h",
       "level": 4.8763,
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-14_PIEVERSE.png",
-      "alert": "Market long PIEVERSE here at CMP (4.919). No DCA, 4H close under 4.817 for stops, TPs above \u2014 TP1 5.191 (2.7R) \u00b7 TP2 5.399 (4.7R) \u00b7 TP3 5.541 (6.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "alert": "Market long PIEVERSE here at CMP (4.917). No DCA, 4H close under 4.817 for stops, TPs above \u2014 TP1 5.191 (2.7R) \u00b7 TP2 5.399 (4.8R) \u00b7 TP3 5.539 (6.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
-      "symbol": "MUSTOCK",
+      "symbol": "ENA",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 761.39,
-      "stop": 746.0,
+      "entry": 0.10468,
+      "stop": 0.1028,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        791.0,
-        824.6,
-        877.0
+        0.1084,
+        0.1108,
+        0.1133
       ],
       "tp_r": [
-        1.92,
-        4.11,
-        7.51
+        1.98,
+        3.26,
+        4.59
       ],
-      "risk_pct": 2.02,
-      "score": 7.883883253751177,
+      "risk_pct": 1.8,
+      "score": 8.295792539025776,
       "facts": [
-        "4H closed above the 755.1 resistance 15 bars ago and is holding above it, low already retested the level",
+        "4H closed above the 0.10405 resistance 2 bars ago and is holding above it, low already retested the level",
         "level rejected price 7x before the flip",
-        "reclaim bar volume 0.7x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +7.9% vs BTC -0.9% (RS +8.8%)"
+        "reclaim bar volume 1.5x the 20-bar average",
+        "above the 1H 200MA",
+        "still under the 4H/daily 200MA",
+        "7d: +14.9% vs BTC -1.0% (RS +15.9%)"
       ],
       "chart_tf": "4h",
-      "level": 755.1,
-      "source": "mexc",
+      "level": 0.10405,
+      "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-12-14_MUSTOCK.png",
-      "alert": "Market long MUSTOCK here at CMP (761.39). No DCA, 4H close under 746 for stops, TPs above \u2014 TP1 791 (1.9R) \u00b7 TP2 824.6 (4.1R) \u00b7 TP3 877 (7.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-12-14_ENA.png",
+      "alert": "Market long ENA here at CMP (0.10468). No DCA, 4H close under 0.1028 for stops, TPs above \u2014 TP1 0.1084 (2.0R) \u00b7 TP2 0.1108 (3.3R) \u00b7 TP3 0.1133 (4.6R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "PI",
       "kind": "daily_breakout",
       "label": "Daily range breakout",
-      "entry": 0.06344,
+      "entry": 0.06399,
       "stop": 0.05805,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.07145,
-        0.07913,
-        0.08799
+        0.07231,
+        0.08153,
+        0.09379
       ],
       "tp_r": [
-        1.49,
-        2.91,
-        4.55
+        1.4,
+        2.95,
+        5.02
       ],
-      "risk_pct": 8.5,
-      "score": 7.435971543979697,
+      "risk_pct": 9.28,
+      "score": 7.440532267225116,
       "facts": [
         "daily close above the 20-day range high 0.05954 (1 day(s) ago) and holding",
         "range depth 41% \u2192 measured move ~0.07699",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +29.1% vs BTC -0.9% (RS +30.0%)"
+        "7d: +30.0% vs BTC -1.0% (RS +31.0%)"
       ],
       "chart_tf": "4h",
       "level": 0.05954,
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-14_PI.png",
-      "alert": "Market long PI here at CMP (0.06344). No DCA, 4H close under 0.05805 for stops, TPs above \u2014 TP1 0.07145 (1.5R) \u00b7 TP2 0.07913 (2.9R) \u00b7 TP3 0.08799 (4.5R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "alert": "Market long PI here at CMP (0.06399). No DCA, 4H close under 0.05805 for stops, TPs above \u2014 TP1 0.07231 (1.4R) \u00b7 TP2 0.08153 (3.0R) \u00b7 TP3 0.09379 (5.0R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
     }
   ],
   "watchlist": [
     {
-      "symbol": "ETC",
+      "symbol": "MU",
       "kind": "sr_flip",
-      "score": 7.57,
-      "entry": 4.924,
-      "stop": 4.799
+      "score": 7.98,
+      "entry": 762.66,
+      "stop": 746.1
     },
     {
       "symbol": "PI",
       "kind": "daily_breakout",
       "score": 7.44,
-      "entry": 0.06344,
+      "entry": 0.06399,
       "stop": 0.05805
+    },
+    {
+      "symbol": "ETC",
+      "kind": "sr_flip",
+      "score": 7.39,
+      "entry": 4.92,
+      "stop": 4.799
     },
     {
       "symbol": "OKB",
       "kind": "sr_flip",
-      "score": 7.36,
-      "entry": 84.21,
+      "score": 7.34,
+      "entry": 84.02,
       "stop": 82.62
     },
     {
-      "symbol": "EVAA",
-      "kind": "ma_retest",
-      "score": 7.27,
-      "entry": 0.5509,
-      "stop": 0.5259
+      "symbol": "XPL",
+      "kind": "sr_flip",
+      "score": 7.07,
+      "entry": 0.02699,
+      "stop": 0.02646
     },
     {
       "symbol": "SPCX",
       "kind": "compression",
-      "score": 6.47,
+      "score": 6.13,
       "entry": 144.54,
-      "stop": 136.1
+      "stop": 136.4
     },
     {
       "symbol": "SPCXSTOCK",
       "kind": "compression",
-      "score": 6.36,
-      "entry": 144.55,
-      "stop": 136.1
-    },
-    {
-      "symbol": "XLM",
-      "kind": "ma_retest",
-      "score": 5.28,
-      "entry": 0.12258,
-      "stop": 0.1194
+      "score": 6.02,
+      "entry": 144.53,
+      "stop": 136.3
     }
   ]
 }
