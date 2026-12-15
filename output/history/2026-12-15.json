@@ -1,43 +1,43 @@
 {
   "date": "2026-12-15",
-  "generated_utc": "2026-12-15T10:03:47+00:00",
-  "universe_size": 132,
-  "scanned": 131,
+  "generated_utc": "2026-12-15T10:23:20+00:00",
+  "universe_size": 157,
+  "scanned": 155,
   "btc": {
     "trend": "down",
     "note": "BTC below its 4H 50MA and pressing recent lows \u2014 Neil sits on hands here; scalp-size only.",
     "above_4h_200": false,
-    "change_3d_pct": -5.77,
-    "last": 44897.7
+    "change_3d_pct": -5.38,
+    "last": 45084.9
   },
   "setups": [
     {
       "symbol": "ANTHROPIC",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 125.84,
+      "entry": 125.03,
       "stop": 122.7,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
+        130.0,
         132.3,
-        144.0,
-        153.9
+        144.0
       ],
       "tp_r": [
-        2.06,
-        5.78,
-        8.94
+        2.13,
+        3.12,
+        8.14
       ],
-      "risk_pct": 2.5,
-      "score": 8.901544786245164,
+      "risk_pct": 1.86,
+      "score": 8.789928694981025,
       "facts": [
         "4H closed above the 124.23 resistance 6 bars ago and is holding above it, low already retested the level",
         "level rejected price 9x before the flip",
         "reclaim bar volume 8.9x the 20-bar average",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +10.7% vs BTC -3.1% (RS +13.8%)",
+        "7d: +10.0% vs BTC -2.7% (RS +12.7%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
@@ -45,13 +45,13 @@
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-15_ANTHROPIC.png",
-      "alert": "Market long ANTHROPIC here at CMP (125.84). No DCA, 4H close under 122.7 for stops, TPs above \u2014 TP1 132.3 (2.1R) \u00b7 TP2 144 (5.8R) \u00b7 TP3 153.9 (8.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "alert": "Market long ANTHROPIC here at CMP (125.03). No DCA, 4H close under 122.7 for stops, TPs above \u2014 TP1 130 (2.1R) \u00b7 TP2 132.3 (3.1R) \u00b7 TP3 144 (8.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "SPCX",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 146.42,
+      "entry": 145.89,
       "stop": 144.1,
       "stop_tf": "4H",
       "dca": null,
@@ -61,19 +61,19 @@
         157.5
       ],
       "tp_r": [
-        1.63,
-        3.57,
-        4.78
+        2.41,
+        4.92,
+        6.49
       ],
-      "risk_pct": 1.58,
-      "score": 8.410855586988173,
+      "risk_pct": 1.23,
+      "score": 8.33042465739117,
       "facts": [
         "4H closed above the 145.92 resistance 6 bars ago and is holding above it, low already retested the level",
         "level rejected price 4x before the flip",
         "reclaim bar volume 4.9x the 20-bar average",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +11.1% vs BTC -3.1% (RS +14.3%)",
+        "7d: +10.7% vs BTC -2.7% (RS +13.5%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
@@ -81,34 +81,34 @@
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-15_SPCX.png",
-      "alert": "Market long SPCX here at CMP (146.42). No DCA, 4H close under 144.1 for stops, TPs above \u2014 TP1 150.2 (1.6R) \u00b7 TP2 154.7 (3.6R) \u00b7 TP3 157.5 (4.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "alert": "Market long SPCX here at CMP (145.89). No DCA, 4H close under 144.1 for stops, TPs above \u2014 TP1 150.2 (2.4R) \u00b7 TP2 154.7 (4.9R) \u00b7 TP3 157.5 (6.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "FIGHT",
       "kind": "daily_breakout",
       "label": "Daily range breakout",
-      "entry": 0.041228,
+      "entry": 0.039968,
       "stop": 0.0385,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
+        0.04261,
         0.04614,
-        0.04995,
-        0.05459
+        0.04819
       ],
       "tp_r": [
         1.8,
-        3.2,
-        4.9
+        4.2,
+        5.6
       ],
-      "risk_pct": 6.62,
-      "score": 6.688760611854152,
+      "risk_pct": 3.67,
+      "score": 6.907262604762311,
       "facts": [
         "daily close above the 20-day range high 0.039497 (1 day(s) ago) and holding",
         "range depth 1270% \u2192 measured move ~0.076112",
         "above the 1H/4H/daily 200MA",
-        "7d: +77.9% vs BTC -3.1% (RS +81.1%)",
-        "already 78% up on the week \u2014 extended, size down or wait for a deeper pullback",
+        "7d: +72.5% vs BTC -2.7% (RS +75.2%)",
+        "already 72% up on the week \u2014 extended, size down or wait for a deeper pullback",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
@@ -116,51 +116,58 @@
       "source": "gate",
       "extra": {},
       "chart": "output/charts/2026-12-15_FIGHT.png",
-      "alert": "Market long FIGHT here at CMP (0.041228). No DCA, 4H close under 0.0385 for stops, TPs above \u2014 TP1 0.04614 (1.8R) \u00b7 TP2 0.04995 (3.2R) \u00b7 TP3 0.05459 (4.9R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "alert": "Market long FIGHT here at CMP (0.039968). No DCA, 4H close under 0.0385 for stops, TPs above \u2014 TP1 0.04261 (1.8R) \u00b7 TP2 0.04614 (4.2R) \u00b7 TP3 0.04819 (5.6R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
     }
   ],
   "watchlist": [
     {
-      "symbol": "FIGHT",
-      "kind": "daily_breakout",
-      "score": 6.69,
-      "entry": 0.041228,
-      "stop": 0.0385
+      "symbol": "AVGOSTOCK",
+      "kind": "sr_flip",
+      "score": 7.51,
+      "entry": 353.43,
+      "stop": 343.9
     },
     {
       "symbol": "AVGO",
+      "kind": "sr_flip",
+      "score": 7.45,
+      "entry": 353.26,
+      "stop": 343.9
+    },
+    {
+      "symbol": "ANT",
+      "kind": "sr_flip",
+      "score": 7.41,
+      "entry": 125.05,
+      "stop": 122.9
+    },
+    {
+      "symbol": "FIGHT",
       "kind": "daily_breakout",
-      "score": 5.66,
-      "entry": 353.83,
-      "stop": 344.5
+      "score": 6.91,
+      "entry": 0.039968,
+      "stop": 0.0385
+    },
+    {
+      "symbol": "TESLA",
+      "kind": "sr_flip",
+      "score": 6.55,
+      "entry": 364.98,
+      "stop": 358.3
     },
     {
       "symbol": "ORCL",
       "kind": "range_low",
-      "score": 3.36,
-      "entry": 101.62,
+      "score": 3.3,
+      "entry": 101.11,
       "stop": 97.3
-    },
-    {
-      "symbol": "ALGO",
-      "kind": "range_low",
-      "score": 2.79,
-      "entry": 0.09392,
-      "stop": 0.09017
     },
     {
       "symbol": "SNDK",
       "kind": "range_low",
-      "score": 2.69,
-      "entry": 88.07,
+      "score": 2.6,
+      "entry": 87.61,
       "stop": 83.42
-    },
-    {
-      "symbol": "NBIS",
-      "kind": "range_low",
-      "score": 1.13,
-      "entry": 86.17,
-      "stop": 82.27
     }
   ]
 }
