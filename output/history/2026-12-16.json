@@ -1,79 +1,43 @@
 {
   "date": "2026-12-16",
-  "generated_utc": "2026-12-16T21:03:53+00:00",
+  "generated_utc": "2026-12-16T21:28:03+00:00",
   "universe_size": 158,
   "scanned": 156,
   "btc": {
     "trend": "down",
     "note": "BTC below its 4H 50MA and pressing recent lows \u2014 Neil sits on hands here; scalp-size only.",
     "above_4h_200": false,
-    "change_3d_pct": -7.92,
-    "last": 43804.7
+    "change_3d_pct": -7.72,
+    "last": 43898.8
   },
   "setups": [
-    {
-      "symbol": "AMDSTOCK",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 453.79,
-      "stop": 442.4,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        479.8,
-        491.2,
-        526.6
-      ],
-      "tp_r": [
-        2.28,
-        3.28,
-        6.39
-      ],
-      "risk_pct": 2.51,
-      "score": 8.813293503673577,
-      "facts": [
-        "4H closed above the 447.87 resistance 2 bars ago and is holding above it, low already retested the level",
-        "level rejected price 20x before the flip",
-        "reclaim bar volume 1.6x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +5.9% vs BTC -10.4% (RS +16.3%)",
-        "BTC is weak \u2014 treat as scalp size until it stabilises"
-      ],
-      "chart_tf": "4h",
-      "level": 447.87,
-      "source": "mexc",
-      "extra": {},
-      "chart": "output/charts/2026-12-16_AMDSTOCK.png",
-      "alert": "Market long AMDSTOCK here at CMP (453.79). No DCA, 4H close under 442.4 for stops, TPs above \u2014 TP1 479.8 (2.3R) \u00b7 TP2 491.2 (3.3R) \u00b7 TP3 526.6 (6.4R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
     {
       "symbol": "AVGOSTOCK",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 360.17,
+      "entry": 363.08,
       "stop": 355.1,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        372.7,
-        379.7,
-        408.1
+        377.4,
+        408.1,
+        432.4
       ],
       "tp_r": [
-        2.47,
-        3.85,
-        9.45
+        1.79,
+        5.64,
+        8.69
       ],
-      "risk_pct": 1.41,
-      "score": 8.755762024605016,
+      "risk_pct": 2.2,
+      "score": 8.749781525105481,
       "facts": [
         "4H closed above the 359.46 resistance 2 bars ago and is holding above it, low already retested the level",
         "level rejected price 14x before the flip",
         "reclaim bar volume 1.5x the 20-bar average",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +11.6% vs BTC -10.4% (RS +21.9%)",
+        "7d: +12.5% vs BTC -10.2% (RS +22.7%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "4h",
@@ -81,92 +45,128 @@
       "source": "mexc",
       "extra": {},
       "chart": "output/charts/2026-12-16_AVGOSTOCK.png",
-      "alert": "Market long AVGOSTOCK here at CMP (360.17). No DCA, 4H close under 355.1 for stops, TPs above \u2014 TP1 372.7 (2.5R) \u00b7 TP2 379.7 (3.9R) \u00b7 TP3 408.1 (9.4R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "alert": "Market long AVGOSTOCK here at CMP (363.08). No DCA, 4H close under 355.1 for stops, TPs above \u2014 TP1 377.4 (1.8R) \u00b7 TP2 408.1 (5.6R) \u00b7 TP3 432.4 (8.7R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "AVGO",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 362.94,
+      "stop": 355.0,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        377.2,
+        408.5,
+        431.3
+      ],
+      "tp_r": [
+        1.8,
+        5.74,
+        8.61
+      ],
+      "risk_pct": 2.19,
+      "score": 8.693755258037832,
+      "facts": [
+        "4H closed above the 359.4 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 14x before the flip",
+        "reclaim bar volume 1.1x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +12.5% vs BTC -10.2% (RS +22.6%)",
+        "BTC is weak \u2014 treat as scalp size until it stabilises"
+      ],
+      "chart_tf": "4h",
+      "level": 359.4,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-16_AVGO.png",
+      "alert": "Market long AVGO here at CMP (362.94). No DCA, 4H close under 355 for stops, TPs above \u2014 TP1 377.2 (1.8R) \u00b7 TP2 408.5 (5.7R) \u00b7 TP3 431.3 (8.6R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "UVXY",
       "kind": "ma_retest",
       "label": "1H 200MA first retest",
-      "entry": 22.5,
+      "entry": 22.34,
       "stop": 21.53,
       "stop_tf": "1H",
       "dca": null,
       "tps": [
+        23.63,
         24.83,
-        25.96,
-        27.6
+        26.42
       ],
       "tp_r": [
-        2.4,
-        3.57,
-        5.26
+        1.59,
+        3.07,
+        5.04
       ],
-      "risk_pct": 4.31,
-      "score": 7.511756477863514,
+      "risk_pct": 3.63,
+      "score": 7.508864716969306,
       "facts": [
-        "first tap of the rising 1H 200MA (21.8636) after a 13% extension above it",
+        "first tap of the rising 1H 200MA (21.8628) after a 13% extension above it",
         "impulse high at 24.97 is the natural first target",
         "above the 1H/4H 200MA",
-        "7d: +13.5% vs BTC -10.4% (RS +23.8%)",
+        "7d: +12.7% vs BTC -10.2% (RS +22.8%)",
         "BTC is weak \u2014 treat as scalp size until it stabilises"
       ],
       "chart_tf": "1h",
-      "level": 21.86355,
+      "level": 21.862750000000002,
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-16_UVXY.png",
-      "alert": "Market long UVXY here at CMP (22.5). No DCA, 1H close under 21.53 for stops, TPs above \u2014 TP1 24.83 (2.4R) \u00b7 TP2 25.96 (3.6R) \u00b7 TP3 27.6 (5.3R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+      "alert": "Market long UVXY here at CMP (22.34). No DCA, 1H close under 21.53 for stops, TPs above \u2014 TP1 23.63 (1.6R) \u00b7 TP2 24.83 (3.1R) \u00b7 TP3 26.42 (5.0R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
     }
   ],
   "watchlist": [
     {
-      "symbol": "MRVL",
-      "kind": "sr_flip",
-      "score": 8.47,
-      "entry": 158.91,
-      "stop": 156.7
-    },
-    {
       "symbol": "UNITREE",
       "kind": "sr_flip",
       "score": 8.39,
-      "entry": 116.68,
+      "entry": 116.92,
       "stop": 114.4
     },
     {
       "symbol": "DRAM",
       "kind": "sr_flip",
-      "score": 7.79,
-      "entry": 41.4,
+      "score": 7.81,
+      "entry": 41.61,
       "stop": 40.71
     },
     {
       "symbol": "UVXY",
       "kind": "ma_retest",
       "score": 7.51,
-      "entry": 22.5,
+      "entry": 22.34,
       "stop": 21.53
-    },
-    {
-      "symbol": "SOXL",
-      "kind": "sr_flip",
-      "score": 7.47,
-      "entry": 36.09,
-      "stop": 35.2
-    },
-    {
-      "symbol": "FLOKI",
-      "kind": "sr_flip",
-      "score": 7.36,
-      "entry": 1.497e-05,
-      "stop": 1.458e-05
     },
     {
       "symbol": "LIT",
       "kind": "sr_flip",
       "score": 7.32,
-      "entry": 2.253,
+      "entry": 2.2538,
       "stop": 2.226
+    },
+    {
+      "symbol": "FLOKI",
+      "kind": "sr_flip",
+      "score": 7.28,
+      "entry": 1.487e-05,
+      "stop": 1.458e-05
+    },
+    {
+      "symbol": "SPCXSTOCK",
+      "kind": "daily_breakout",
+      "score": 7.22,
+      "entry": 147.54,
+      "stop": 142.2
+    },
+    {
+      "symbol": "ANTHROPIC",
+      "kind": "daily_breakout",
+      "score": 7.1,
+      "entry": 132.42,
+      "stop": 129.0
     }
   ]
 }
