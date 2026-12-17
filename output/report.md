@@ -1,64 +1,60 @@
-# Neil-style setups — 2026-12-16
+# Neil-style setups — 2026-12-17
 
-**BTC context:** BTC below its 4H 50MA and pressing recent lows — Neil sits on hands here; scalp-size only. (3d -7.7%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -1.3%)
 
-Scanned 156 USDT perps; 23 raw setups; showing top 3.
+Scanned 160 USDT perps; 35 raw setups; showing top 3.
 
-## 1. AVGOSTOCK — 4H SR flip / retest  (score 8.7)
+## 1. QQQSTOCK — 4H SR flip / retest  (score 9.1)
 
-> Market long AVGOSTOCK here at CMP (363.08). No DCA, 4H close under 355.1 for stops, TPs above — TP1 377.4 (1.8R) · TP2 408.1 (5.6R) · TP3 432.4 (8.7R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long QQQSTOCK here at CMP (665.33). No DCA, 4H close under 648.1 for stops, TPs above — TP1 699.8 (2.0R) · TP2 735.5 (4.1R) · TP3 759.6 (5.5R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.20% · TP1 1.8R · TP2 5.6R · TP3 8.7R
+Risk to stop: 2.59% · TP1 2.0R · TP2 4.1R · TP3 5.5R
 
 Why it qualifies:
-- 4H closed above the 359.46 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 14x before the flip
-- reclaim bar volume 1.5x the 20-bar average
+- 4H closed above the 656 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 35x before the flip
+- reclaim bar volume 2.1x the 20-bar average
 - above the 1H/4H 200MA
 - still under the daily 200MA
-- 7d: +12.5% vs BTC -10.2% (RS +22.7%)
-- BTC is weak — treat as scalp size until it stabilises
+- 7d: +5.7% vs BTC -1.5% (RS +7.3%)
 
-![chart](output/charts/2026-12-16_AVGOSTOCK.png)
+![chart](output/charts/2026-12-17_QQQSTOCK.png)
 
-## 2. AVGO — 4H SR flip / retest  (score 8.7)
+## 2. VVV — 4H SR flip / retest  (score 9.1)
 
-> Market long AVGO here at CMP (362.94). No DCA, 4H close under 355 for stops, TPs above — TP1 377.2 (1.8R) · TP2 408.5 (5.7R) · TP3 431.3 (8.6R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long VVV here at CMP (26.02). No DCA, 4H close under 25.38 for stops, TPs above — TP1 27.14 (1.8R) · TP2 28.33 (3.6R) · TP3 29.27 (5.1R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.19% · TP1 1.8R · TP2 5.7R · TP3 8.6R
+Risk to stop: 2.44% · TP1 1.8R · TP2 3.6R · TP3 5.1R
 
 Why it qualifies:
-- 4H closed above the 359.4 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 14x before the flip
+- 4H closed above the 25.697 resistance 3 bars ago and is holding above it, low already retested the level
+- level rejected price 5x before the flip
 - reclaim bar volume 1.1x the 20-bar average
 - above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +12.5% vs BTC -10.2% (RS +22.6%)
-- BTC is weak — treat as scalp size until it stabilises
+- 7d: +12.0% vs BTC -1.5% (RS +13.5%)
 
-![chart](output/charts/2026-12-16_AVGO.png)
+![chart](output/charts/2026-12-17_VVV.png)
 
-## 3. UVXY — 1H 200MA first retest  (score 7.5)
+## 3. AVGOSTOCK — Daily range breakout  (score 8.9)
 
-> Market long UVXY here at CMP (22.34). No DCA, 1H close under 21.53 for stops, TPs above — TP1 23.63 (1.6R) · TP2 24.83 (3.1R) · TP3 26.42 (5.0R). Once TP1 hits, stops to BE. First retest of the 200MA after the push — think we get a bounce.
+> Market long AVGOSTOCK here at CMP (384.01). No DCA, 4H close under 359.5 for stops, TPs above — TP1 436 (2.1R) · TP2 507.7 (5.0R) · TP3 542 (6.5R). Once TP1 hits, stops to BE. Daily range breakout — not missing this one, still looks good.
 
-Risk to stop: 3.63% · TP1 1.6R · TP2 3.1R · TP3 5.0R
+Risk to stop: 6.38% · TP1 2.1R · TP2 5.0R · TP3 6.5R
 
 Why it qualifies:
-- first tap of the rising 1H 200MA (21.8628) after a 13% extension above it
-- impulse high at 24.97 is the natural first target
-- above the 1H/4H 200MA
-- 7d: +12.7% vs BTC -10.2% (RS +22.8%)
-- BTC is weak — treat as scalp size until it stabilises
+- daily close above the 20-day range high 368.81 (0 day(s) ago) and holding
+- range depth 22% → measured move ~436.45
+- above the 1H/4H/daily 200MA
+- 7d: +20.6% vs BTC -1.5% (RS +22.2%)
 
-![chart](output/charts/2026-12-16_UVXY.png)
+![chart](output/charts/2026-12-17_AVGOSTOCK.png)
 
 ## Watchlist (next in line)
 
-- UNITREE — sr_flip (score 8.39)
-- DRAM — sr_flip (score 7.81)
-- UVXY — ma_retest (score 7.51)
-- LIT — sr_flip (score 7.32)
-- FLOKI — sr_flip (score 7.28)
-- SPCXSTOCK — daily_breakout (score 7.22)
-- ANTHROPIC — daily_breakout (score 7.1)
+- AVGO — daily_breakout (score 8.84)
+- TESLA — sr_flip (score 8.43)
+- PEPE — daily_breakout (score 8.1)
+- NOT — daily_breakout (score 7.98)
+- ANTHROPIC — daily_breakout (score 7.95)
+- ENA — daily_breakout (score 7.94)
+- MU — daily_breakout (score 7.94)
