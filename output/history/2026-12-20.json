@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-20",
+  "generated_utc": "2026-12-20T17:17:41+00:00",
+  "universe_size": 116,
+  "scanned": 115,
+  "btc": {
+    "trend": "chop",
+    "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
+    "above_4h_200": false,
+    "change_3d_pct": 2.08,
+    "last": 46826.0
+  },
+  "setups": [
+    {
+      "symbol": "ALGO",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 0.1084,
+      "stop": 0.107,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.1103,
+        0.1128,
+        0.1172
+      ],
+      "tp_r": [
+        1.36,
+        3.14,
+        6.29
+      ],
+      "risk_pct": 1.29,
+      "score": 10.401743528221129,
+      "facts": [
+        "4H closed above the 0.10832 resistance 3 bars ago and is holding above it, low already retested the level",
+        "level rejected price 4x before the flip",
+        "reclaim bar volume 3.1x the 20-bar average",
+        "above the 1H/4H/daily 200MA",
+        "7d: +16.7% vs BTC -1.6% (RS +18.3%)"
+      ],
+      "chart_tf": "4h",
+      "level": 0.10832,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-20_ALGO.png",
+      "alert": "Market long ALGO here at CMP (0.1084). No DCA, 4H close under 0.107 for stops, TPs above \u2014 TP1 0.1103 (1.4R) \u00b7 TP2 0.1128 (3.1R) \u00b7 TP3 0.1172 (6.3R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "WLD",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 0.2463,
+      "stop": 0.2437,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.2535,
+        0.2597,
+        0.2654
+      ],
+      "tp_r": [
+        2.77,
+        5.15,
+        7.35
+      ],
+      "risk_pct": 1.06,
+      "score": 9.388928015782053,
+      "facts": [
+        "4H closed above the 0.2467 resistance 11 bars ago and is holding above it, low already retested the level",
+        "level rejected price 17x before the flip",
+        "reclaim bar volume 1.0x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +19.3% vs BTC -1.6% (RS +20.9%)"
+      ],
+      "chart_tf": "4h",
+      "level": 0.2467,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-20_WLD.png",
+      "alert": "Market long WLD here at CMP (0.2463). No DCA, 4H close under 0.2437 for stops, TPs above \u2014 TP1 0.2535 (2.8R) \u00b7 TP2 0.2597 (5.2R) \u00b7 TP3 0.2654 (7.3R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "PEPE",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 4.0734e-06,
+      "stop": 3.837e-06,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        4.575e-06,
+        5.013e-06,
+        5.351e-06
+      ],
+      "tp_r": [
+        2.12,
+        3.97,
+        5.4
+      ],
+      "risk_pct": 5.8,
+      "score": 8.114876047476514,
+      "facts": [
+        "daily close above the 20-day range high 3.9358e-06 (2 day(s) ago) and holding",
+        "range depth 57% \u2192 measured move ~5.3584e-06",
+        "above the 1H/4H/daily 200MA",
+        "7d: +12.5% vs BTC -1.6% (RS +14.0%)"
+      ],
+      "chart_tf": "4h",
+      "level": 3.9358e-06,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-20_PEPE.png",
+      "alert": "Market long PEPE here at CMP (4.0734e-06). No DCA, 4H close under 3.837e-06 for stops, TPs above \u2014 TP1 4.575e-06 (2.1R) \u00b7 TP2 5.013e-06 (4.0R) \u00b7 TP3 5.351e-06 (5.4R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "PEPE",
+      "kind": "daily_breakout",
+      "score": 8.11,
+      "entry": 4.0734e-06,
+      "stop": 3.837e-06
+    },
+    {
+      "symbol": "GOOGLSTOCK",
+      "kind": "sr_flip",
+      "score": 7.81,
+      "entry": 286.02,
+      "stop": 282.6
+    },
+    {
+      "symbol": "AAVE",
+      "kind": "sr_flip",
+      "score": 7.69,
+      "entry": 95.26,
+      "stop": 93.34
+    },
+    {
+      "symbol": "SPCX",
+      "kind": "daily_breakout",
+      "score": 7.35,
+      "entry": 155.47,
+      "stop": 149.0
+    },
+    {
+      "symbol": "INJ",
+      "kind": "sr_flip",
+      "score": 6.95,
+      "entry": 5.0,
+      "stop": 4.927
+    },
+    {
+      "symbol": "DOGE",
+      "kind": "sr_flip",
+      "score": 6.82,
+      "entry": 0.04942,
+      "stop": 0.04855
+    },
+    {
+      "symbol": "ADA",
+      "kind": "sr_flip",
+      "score": 6.8,
+      "entry": 0.1326,
+      "stop": 0.13
+    }
+  ]
+}
