@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-21",
+  "generated_utc": "2026-12-21T21:04:13+00:00",
+  "universe_size": 142,
+  "scanned": 141,
+  "btc": {
+    "trend": "chop",
+    "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
+    "above_4h_200": false,
+    "change_3d_pct": -2.21,
+    "last": 44708.5
+  },
+  "setups": [
+    {
+      "symbol": "CL",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 81.79,
+      "stop": 80.53,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        84.27,
+        87.59,
+        92.75
+      ],
+      "tp_r": [
+        1.97,
+        4.6,
+        8.7
+      ],
+      "risk_pct": 1.54,
+      "score": 9.440367893770846,
+      "facts": [
+        "4H closed above the 81.51 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 20x before the flip",
+        "reclaim bar volume 2.8x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +6.3% vs BTC -1.0% (RS +7.3%)"
+      ],
+      "chart_tf": "4h",
+      "level": 81.51,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-21_CL.png",
+      "alert": "Market long CL here at CMP (81.79). No DCA, 4H close under 80.53 for stops, TPs above \u2014 TP1 84.27 (2.0R) \u00b7 TP2 87.59 (4.6R) \u00b7 TP3 92.75 (8.7R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "GOOGLSTOCK",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 290.63,
+      "stop": 283.4,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        303.6,
+        327.9,
+        342.5
+      ],
+      "tp_r": [
+        1.79,
+        5.15,
+        7.17
+      ],
+      "risk_pct": 2.49,
+      "score": 9.041437447547816,
+      "facts": [
+        "4H closed above the 286.93 resistance 6 bars ago and is holding above it, low already retested the level",
+        "level rejected price 10x before the flip",
+        "reclaim bar volume 2.1x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +8.2% vs BTC -1.0% (RS +9.3%)"
+      ],
+      "chart_tf": "4h",
+      "level": 286.93,
+      "source": "mexc",
+      "extra": {},
+      "chart": "output/charts/2026-12-21_GOOGLSTOCK.png",
+      "alert": "Market long GOOGLSTOCK here at CMP (290.63). No DCA, 4H close under 283.4 for stops, TPs above \u2014 TP1 303.6 (1.8R) \u00b7 TP2 327.9 (5.2R) \u00b7 TP3 342.5 (7.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "SKYAI",
+      "kind": "ma_retest",
+      "label": "1H 200MA first retest",
+      "entry": 0.06278,
+      "stop": 0.06124,
+      "stop_tf": "1H",
+      "dca": null,
+      "tps": [
+        0.06555,
+        0.0677,
+        0.07032
+      ],
+      "tp_r": [
+        1.8,
+        3.19,
+        4.9
+      ],
+      "risk_pct": 2.45,
+      "score": 9.038481114475724,
+      "facts": [
+        "first tap of the rising 1H 200MA (0.0621803) after a 116% extension above it",
+        "impulse high at 0.12119 is the natural first target",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +20.7% vs BTC -1.0% (RS +21.7%)"
+      ],
+      "chart_tf": "1h",
+      "level": 0.062180299999999994,
+      "source": "gate",
+      "extra": {},
+      "chart": "output/charts/2026-12-21_SKYAI.png",
+      "alert": "Market long SKYAI here at CMP (0.06278). No DCA, 1H close under 0.06124 for stops, TPs above \u2014 TP1 0.06555 (1.8R) \u00b7 TP2 0.0677 (3.2R) \u00b7 TP3 0.07032 (4.9R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "PEPE",
+      "kind": "ma_retest",
+      "score": 8.98,
+      "entry": 3.8608e-06,
+      "stop": 3.734e-06
+    },
+    {
+      "symbol": "ZHIPU",
+      "kind": "sr_flip",
+      "score": 8.96,
+      "entry": 70.83,
+      "stop": 69.56
+    },
+    {
+      "symbol": "SPX500",
+      "kind": "sr_flip",
+      "score": 8.84,
+      "entry": 7349.5,
+      "stop": 7247.0
+    },
+    {
+      "symbol": "PUMP",
+      "kind": "ma_retest",
+      "score": 8.59,
+      "entry": 0.002602,
+      "stop": 0.002534
+    },
+    {
+      "symbol": "NBIS",
+      "kind": "sr_flip",
+      "score": 8.53,
+      "entry": 99.87,
+      "stop": 97.9
+    },
+    {
+      "symbol": "NBISSTOCK",
+      "kind": "sr_flip",
+      "score": 8.45,
+      "entry": 99.78,
+      "stop": 97.87
+    },
+    {
+      "symbol": "RKLB",
+      "kind": "sr_flip",
+      "score": 8.16,
+      "entry": 61.15,
+      "stop": 59.64
+    }
+  ]
+}
