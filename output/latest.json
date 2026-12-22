@@ -1,168 +1,169 @@
 {
-  "date": "2026-12-21",
-  "generated_utc": "2026-12-21T21:22:26+00:00",
+  "date": "2026-12-22",
+  "generated_utc": "2026-12-22T19:17:39+00:00",
   "universe_size": 142,
   "scanned": 141,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": -1.74,
-    "last": 44924.3
+    "change_3d_pct": -3.65,
+    "last": 45191.0
   },
   "setups": [
     {
       "symbol": "CL",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 81.82,
-      "stop": 80.53,
+      "entry": 84.09,
+      "stop": 82.51,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        84.27,
-        87.59,
-        92.75
+        87.65,
+        92.8,
+        94.76
       ],
       "tp_r": [
-        1.9,
-        4.47,
-        8.47
+        2.25,
+        5.51,
+        6.75
       ],
-      "risk_pct": 1.58,
-      "score": 9.39694098925469,
+      "risk_pct": 1.88,
+      "score": 9.539161867062267,
       "facts": [
-        "4H closed above the 81.51 resistance 2 bars ago and is holding above it, low already retested the level",
-        "level rejected price 20x before the flip",
-        "reclaim bar volume 2.8x the 20-bar average",
+        "4H closed above the 83.52 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 34x before the flip",
+        "reclaim bar volume 8.2x the 20-bar average",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +6.3% vs BTC -0.6% (RS +6.9%)"
+        "7d: +11.1% vs BTC +2.1% (RS +9.1%)"
       ],
       "chart_tf": "4h",
-      "level": 81.51,
-      "source": "gate",
-      "extra": {},
-      "chart": "output/charts/2026-12-21_CL.png",
-      "alert": "Market long CL here at CMP (81.82). No DCA, 4H close under 80.53 for stops, TPs above \u2014 TP1 84.27 (1.9R) \u00b7 TP2 87.59 (4.5R) \u00b7 TP3 92.75 (8.5R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
-    {
-      "symbol": "PEPE",
-      "kind": "ma_retest",
-      "label": "1H 200MA first retest",
-      "entry": 3.8817e-06,
-      "stop": 3.734e-06,
-      "stop_tf": "1H",
-      "dca": null,
-      "tps": [
-        4.158e-06,
-        4.575e-06,
-        4.752e-06
-      ],
-      "tp_r": [
-        1.87,
-        4.69,
-        5.89
-      ],
-      "risk_pct": 3.81,
-      "score": 8.997767404619184,
-      "facts": [
-        "first tap of the rising 1H 200MA (3.79141e-06) after a 15% extension above it",
-        "impulse high at 4.2486e-06 is the natural first target",
-        "above the 1H/4H/daily 200MA",
-        "7d: +11.6% vs BTC -0.6% (RS +12.1%)"
-      ],
-      "chart_tf": "1h",
-      "level": 3.791407e-06,
+      "level": 83.52,
       "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-12-21_PEPE.png",
-      "alert": "Market long PEPE here at CMP (3.8817e-06). No DCA, 1H close under 3.734e-06 for stops, TPs above \u2014 TP1 4.158e-06 (1.9R) \u00b7 TP2 4.575e-06 (4.7R) \u00b7 TP3 4.752e-06 (5.9R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
-    },
-    {
-      "symbol": "ZHIPU",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 70.77,
-      "stop": 69.56,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        73.06,
-        75.34,
-        83.73
-      ],
-      "tp_r": [
-        1.89,
-        3.78,
-        10.71
-      ],
-      "risk_pct": 1.71,
-      "score": 8.901336411705868,
-      "facts": [
-        "4H closed above the 70.41 resistance 6 bars ago and is holding above it, low already retested the level",
-        "level rejected price 1x before the flip",
-        "reclaim bar volume 8.3x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "7d: +18.7% vs BTC -0.6% (RS +19.3%)"
-      ],
-      "chart_tf": "4h",
-      "level": 70.41,
-      "source": "okx",
-      "extra": {},
-      "chart": "output/charts/2026-12-21_ZHIPU.png",
-      "alert": "Market long ZHIPU here at CMP (70.77). No DCA, 4H close under 69.56 for stops, TPs above \u2014 TP1 73.06 (1.9R) \u00b7 TP2 75.34 (3.8R) \u00b7 TP3 83.73 (10.7R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    }
-  ],
-  "watchlist": [
-    {
-      "symbol": "SPX500",
-      "kind": "sr_flip",
-      "score": 8.79,
-      "entry": 7349.2,
-      "stop": 7247.0
-    },
-    {
-      "symbol": "PUMP",
-      "kind": "ma_retest",
-      "score": 8.58,
-      "entry": 0.002609,
-      "stop": 0.002534
-    },
-    {
-      "symbol": "NBIS",
-      "kind": "sr_flip",
-      "score": 8.47,
-      "entry": 99.76,
-      "stop": 97.9
-    },
-    {
-      "symbol": "NBISSTOCK",
-      "kind": "sr_flip",
-      "score": 8.4,
-      "entry": 99.76,
-      "stop": 97.87
-    },
-    {
-      "symbol": "TRUST",
-      "kind": "daily_breakout",
-      "score": 8.12,
-      "entry": 0.09336,
-      "stop": 0.08911
-    },
-    {
-      "symbol": "HYPE",
-      "kind": "sr_flip",
-      "score": 7.99,
-      "entry": 65.017,
-      "stop": 64.21
+      "chart": "output/charts/2026-12-22_CL.png",
+      "alert": "Market long CL here at CMP (84.09). No DCA, 4H close under 82.51 for stops, TPs above \u2014 TP1 87.65 (2.2R) \u00b7 TP2 92.8 (5.5R) \u00b7 TP3 94.76 (6.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "TQQQ",
       "kind": "sr_flip",
-      "score": 7.91,
-      "entry": 54.17,
-      "stop": 52.82
+      "label": "4H SR flip / retest",
+      "entry": 51.74,
+      "stop": 50.43,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        54.67,
+        56.26,
+        58.38
+      ],
+      "tp_r": [
+        2.24,
+        3.45,
+        5.07
+      ],
+      "risk_pct": 2.53,
+      "score": 8.727819774888392,
+      "facts": [
+        "4H closed above the 51.05 resistance 18 bars ago and is holding above it, low already retested the level",
+        "level rejected price 14x before the flip",
+        "reclaim bar volume 0.1x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "7d: +21.1% vs BTC +2.1% (RS +19.0%)"
+      ],
+      "chart_tf": "4h",
+      "level": 51.05,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-22_TQQQ.png",
+      "alert": "Market long TQQQ here at CMP (51.74). No DCA, 4H close under 50.43 for stops, TPs above \u2014 TP1 54.67 (2.2R) \u00b7 TP2 56.26 (3.5R) \u00b7 TP3 58.38 (5.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "ENA",
+      "kind": "ma_retest",
+      "label": "1H 200MA first retest",
+      "entry": 0.11557,
+      "stop": 0.1125,
+      "stop_tf": "1H",
+      "dca": null,
+      "tps": [
+        0.1221,
+        0.1294,
+        0.1393
+      ],
+      "tp_r": [
+        2.13,
+        4.5,
+        7.73
+      ],
+      "risk_pct": 2.66,
+      "score": 8.726703739434132,
+      "facts": [
+        "first tap of the rising 1H 200MA (0.114282) after a 18% extension above it",
+        "impulse high at 0.12949 is the natural first target",
+        "above the 1H/4H 200MA",
+        "still under the daily 200MA",
+        "7d: +19.5% vs BTC +2.1% (RS +17.5%)"
+      ],
+      "chart_tf": "1h",
+      "level": 0.11428239999999999,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-22_ENA.png",
+      "alert": "Market long ENA here at CMP (0.11557). No DCA, 1H close under 0.1125 for stops, TPs above \u2014 TP1 0.1221 (2.1R) \u00b7 TP2 0.1294 (4.5R) \u00b7 TP3 0.1393 (7.7R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "PEPE",
+      "kind": "ma_retest",
+      "score": 8.4,
+      "entry": 3.89e-06,
+      "stop": 3.762e-06
+    },
+    {
+      "symbol": "USELESS",
+      "kind": "sr_flip",
+      "score": 8.13,
+      "entry": 0.10656,
+      "stop": 0.1045
+    },
+    {
+      "symbol": "MINIMAX",
+      "kind": "ma_retest",
+      "score": 8.03,
+      "entry": 28.6,
+      "stop": 27.84
+    },
+    {
+      "symbol": "BMT",
+      "kind": "sr_flip",
+      "score": 8.0,
+      "entry": 0.01535,
+      "stop": 0.01497
+    },
+    {
+      "symbol": "GOOGLSTOCK",
+      "kind": "sr_flip",
+      "score": 7.62,
+      "entry": 289.85,
+      "stop": 282.6
+    },
+    {
+      "symbol": "ORCL",
+      "kind": "ma_retest",
+      "score": 7.36,
+      "entry": 117.71,
+      "stop": 113.8
+    },
+    {
+      "symbol": "QQQSTOCK",
+      "kind": "sr_flip",
+      "score": 7.05,
+      "entry": 668.61,
+      "stop": 654.7
     }
   ]
 }
