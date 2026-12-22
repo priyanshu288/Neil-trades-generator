@@ -1,169 +1,168 @@
 {
   "date": "2026-12-22",
-  "generated_utc": "2026-12-22T19:17:39+00:00",
+  "generated_utc": "2026-12-22T19:43:10+00:00",
   "universe_size": 142,
   "scanned": 141,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": -3.65,
-    "last": 45191.0
+    "change_3d_pct": -3.33,
+    "last": 45344.0
   },
   "setups": [
     {
       "symbol": "CL",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 84.09,
+      "entry": 84.53,
       "stop": 82.51,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
         87.65,
         92.8,
-        94.76
+        96.85
       ],
       "tp_r": [
-        2.25,
-        5.51,
-        6.75
+        1.54,
+        4.09,
+        6.1
       ],
-      "risk_pct": 1.88,
-      "score": 9.539161867062267,
+      "risk_pct": 2.39,
+      "score": 9.564537559437678,
       "facts": [
         "4H closed above the 83.52 resistance 2 bars ago and is holding above it, low already retested the level",
         "level rejected price 34x before the flip",
         "reclaim bar volume 8.2x the 20-bar average",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +11.1% vs BTC +2.1% (RS +9.1%)"
+        "7d: +11.7% vs BTC +2.4% (RS +9.3%)"
       ],
       "chart_tf": "4h",
       "level": 83.52,
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-22_CL.png",
-      "alert": "Market long CL here at CMP (84.09). No DCA, 4H close under 82.51 for stops, TPs above \u2014 TP1 87.65 (2.2R) \u00b7 TP2 92.8 (5.5R) \u00b7 TP3 94.76 (6.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
-    {
-      "symbol": "TQQQ",
-      "kind": "sr_flip",
-      "label": "4H SR flip / retest",
-      "entry": 51.74,
-      "stop": 50.43,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        54.67,
-        56.26,
-        58.38
-      ],
-      "tp_r": [
-        2.24,
-        3.45,
-        5.07
-      ],
-      "risk_pct": 2.53,
-      "score": 8.727819774888392,
-      "facts": [
-        "4H closed above the 51.05 resistance 18 bars ago and is holding above it, low already retested the level",
-        "level rejected price 14x before the flip",
-        "reclaim bar volume 0.1x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "7d: +21.1% vs BTC +2.1% (RS +19.0%)"
-      ],
-      "chart_tf": "4h",
-      "level": 51.05,
-      "source": "okx",
-      "extra": {},
-      "chart": "output/charts/2026-12-22_TQQQ.png",
-      "alert": "Market long TQQQ here at CMP (51.74). No DCA, 4H close under 50.43 for stops, TPs above \u2014 TP1 54.67 (2.2R) \u00b7 TP2 56.26 (3.5R) \u00b7 TP3 58.38 (5.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "alert": "Market long CL here at CMP (84.53). No DCA, 4H close under 82.51 for stops, TPs above \u2014 TP1 87.65 (1.5R) \u00b7 TP2 92.8 (4.1R) \u00b7 TP3 96.85 (6.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
       "symbol": "ENA",
       "kind": "ma_retest",
       "label": "1H 200MA first retest",
-      "entry": 0.11557,
+      "entry": 0.11498,
       "stop": 0.1125,
       "stop_tf": "1H",
       "dca": null,
       "tps": [
+        0.1193,
         0.1221,
-        0.1294,
-        0.1393
+        0.1294
       ],
       "tp_r": [
-        2.13,
-        4.5,
-        7.73
+        1.74,
+        2.87,
+        5.81
       ],
-      "risk_pct": 2.66,
-      "score": 8.726703739434132,
+      "risk_pct": 2.16,
+      "score": 8.634149361268593,
       "facts": [
-        "first tap of the rising 1H 200MA (0.114282) after a 18% extension above it",
+        "first tap of the rising 1H 200MA (0.114279) after a 18% extension above it",
         "impulse high at 0.12949 is the natural first target",
         "above the 1H/4H 200MA",
         "still under the daily 200MA",
-        "7d: +19.5% vs BTC +2.1% (RS +17.5%)"
+        "7d: +18.9% vs BTC +2.4% (RS +16.5%)"
       ],
       "chart_tf": "1h",
-      "level": 0.11428239999999999,
+      "level": 0.11427944999999999,
       "source": "okx",
       "extra": {},
       "chart": "output/charts/2026-12-22_ENA.png",
-      "alert": "Market long ENA here at CMP (0.11557). No DCA, 1H close under 0.1125 for stops, TPs above \u2014 TP1 0.1221 (2.1R) \u00b7 TP2 0.1294 (4.5R) \u00b7 TP3 0.1393 (7.7R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+      "alert": "Market long ENA here at CMP (0.11498). No DCA, 1H close under 0.1125 for stops, TPs above \u2014 TP1 0.1193 (1.7R) \u00b7 TP2 0.1221 (2.9R) \u00b7 TP3 0.1294 (5.8R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+    },
+    {
+      "symbol": "TQQQ",
+      "kind": "ma_retest",
+      "label": "1H 200MA first retest",
+      "entry": 51.91,
+      "stop": 49.46,
+      "stop_tf": "1H",
+      "dca": null,
+      "tps": [
+        56.26,
+        61.75,
+        64.87
+      ],
+      "tp_r": [
+        1.78,
+        4.02,
+        5.29
+      ],
+      "risk_pct": 4.72,
+      "score": 8.581394868292683,
+      "facts": [
+        "first tap of the rising 1H 200MA (50.2173) after a 12% extension above it",
+        "impulse high at 55.13 is the natural first target",
+        "above the 1H/4H 200MA",
+        "7d: +21.5% vs BTC +2.4% (RS +19.1%)"
+      ],
+      "chart_tf": "1h",
+      "level": 50.2173,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2026-12-22_TQQQ.png",
+      "alert": "Market long TQQQ here at CMP (51.91). No DCA, 1H close under 49.46 for stops, TPs above \u2014 TP1 56.26 (1.8R) \u00b7 TP2 61.75 (4.0R) \u00b7 TP3 64.87 (5.3R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
     }
   ],
   "watchlist": [
     {
       "symbol": "PEPE",
       "kind": "ma_retest",
-      "score": 8.4,
-      "entry": 3.89e-06,
+      "score": 8.36,
+      "entry": 3.889e-06,
       "stop": 3.762e-06
     },
     {
-      "symbol": "USELESS",
+      "symbol": "OPENAI",
       "kind": "sr_flip",
-      "score": 8.13,
-      "entry": 0.10656,
-      "stop": 0.1045
-    },
-    {
-      "symbol": "MINIMAX",
-      "kind": "ma_retest",
-      "score": 8.03,
-      "entry": 28.6,
-      "stop": 27.84
+      "score": 8.02,
+      "entry": 1417.6,
+      "stop": 1400.0
     },
     {
       "symbol": "BMT",
       "kind": "sr_flip",
       "score": 8.0,
-      "entry": 0.01535,
+      "entry": 0.01527,
       "stop": 0.01497
+    },
+    {
+      "symbol": "MINIMAX",
+      "kind": "ma_retest",
+      "score": 7.98,
+      "entry": 28.56,
+      "stop": 27.84
     },
     {
       "symbol": "GOOGLSTOCK",
       "kind": "sr_flip",
-      "score": 7.62,
-      "entry": 289.85,
+      "score": 7.59,
+      "entry": 290.05,
       "stop": 282.6
+    },
+    {
+      "symbol": "AVGOSTOCK",
+      "kind": "daily_breakout",
+      "score": 7.49,
+      "entry": 388.88,
+      "stop": 384.3
     },
     {
       "symbol": "ORCL",
       "kind": "ma_retest",
-      "score": 7.36,
-      "entry": 117.71,
+      "score": 7.33,
+      "entry": 117.8,
       "stop": 113.8
-    },
-    {
-      "symbol": "QQQSTOCK",
-      "kind": "sr_flip",
-      "score": 7.05,
-      "entry": 668.61,
-      "stop": 654.7
     }
   ]
 }
