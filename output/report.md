@@ -1,60 +1,59 @@
-# Neil-style setups — 2026-12-22
+# Neil-style setups — 2026-12-23
 
-**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d -3.3%)
+**BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +0.2%)
 
-Scanned 141 USDT perps; 26 raw setups; showing top 3.
+Scanned 142 USDT perps; 18 raw setups; showing top 3.
 
-## 1. CL — 4H SR flip / retest  (score 9.6)
+## 1. SPCX — 4H SR flip / retest  (score 9.4)
 
-> Market long CL here at CMP (84.53). No DCA, 4H close under 82.51 for stops, TPs above — TP1 87.65 (1.5R) · TP2 92.8 (4.1R) · TP3 96.85 (6.1R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long SPCX here at CMP (157.4). No DCA, 4H close under 155 for stops, TPs above — TP1 161.7 (1.8R) · TP2 167.1 (4.0R) · TP3 176.3 (7.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.39% · TP1 1.5R · TP2 4.1R · TP3 6.1R
-
-Why it qualifies:
-- 4H closed above the 83.52 resistance 2 bars ago and is holding above it, low already retested the level
-- level rejected price 34x before the flip
-- reclaim bar volume 8.2x the 20-bar average
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +11.7% vs BTC +2.4% (RS +9.3%)
-
-![chart](output/charts/2026-12-22_CL.png)
-
-## 2. ENA — 1H 200MA first retest  (score 8.6)
-
-> Market long ENA here at CMP (0.11498). No DCA, 1H close under 0.1125 for stops, TPs above — TP1 0.1193 (1.7R) · TP2 0.1221 (2.9R) · TP3 0.1294 (5.8R). Once TP1 hits, stops to BE. First retest of the 200MA after the push — think we get a bounce.
-
-Risk to stop: 2.16% · TP1 1.7R · TP2 2.9R · TP3 5.8R
+Risk to stop: 1.52% · TP1 1.8R · TP2 4.0R · TP3 7.9R
 
 Why it qualifies:
-- first tap of the rising 1H 200MA (0.114279) after a 18% extension above it
-- impulse high at 0.12949 is the natural first target
-- above the 1H/4H 200MA
-- still under the daily 200MA
-- 7d: +18.9% vs BTC +2.4% (RS +16.5%)
+- 4H closed above the 156.97 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 16x before the flip
+- reclaim bar volume 5.4x the 20-bar average
+- above the 1H/4H/daily 200MA
+- 7d: +6.6% vs BTC +6.6% (RS +0.0%)
 
-![chart](output/charts/2026-12-22_ENA.png)
+![chart](output/charts/2026-12-23_SPCX.png)
 
-## 3. TQQQ — 1H 200MA first retest  (score 8.6)
+## 2. SPCXSTOCK — 4H SR flip / retest  (score 9.2)
 
-> Market long TQQQ here at CMP (51.91). No DCA, 1H close under 49.46 for stops, TPs above — TP1 56.26 (1.8R) · TP2 61.75 (4.0R) · TP3 64.87 (5.3R). Once TP1 hits, stops to BE. First retest of the 200MA after the push — think we get a bounce.
+> Market long SPCXSTOCK here at CMP (157.41). No DCA, 4H close under 155 for stops, TPs above — TP1 161.7 (1.8R) · TP2 167 (4.0R) · TP3 176.2 (7.8R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 4.72% · TP1 1.8R · TP2 4.0R · TP3 5.3R
+Risk to stop: 1.53% · TP1 1.8R · TP2 4.0R · TP3 7.8R
 
 Why it qualifies:
-- first tap of the rising 1H 200MA (50.2173) after a 12% extension above it
-- impulse high at 55.13 is the natural first target
-- above the 1H/4H 200MA
-- 7d: +21.5% vs BTC +2.4% (RS +19.1%)
+- 4H closed above the 156.96 resistance 2 bars ago and is holding above it, low already retested the level
+- level rejected price 16x before the flip
+- reclaim bar volume 5.3x the 20-bar average
+- above the 1H/4H/daily 200MA
+- 7d: +6.6% vs BTC +6.6% (RS +0.0%)
 
-![chart](output/charts/2026-12-22_TQQQ.png)
+![chart](output/charts/2026-12-23_SPCXSTOCK.png)
+
+## 3. TESLA — 1H 200MA first retest  (score 7.0)
+
+> Market long TESLA here at CMP (394.35). No DCA, 1H close under 379.2 for stops, TPs above — TP1 416.4 (1.5R) · TP2 437.3 (2.8R) · TP3 468.5 (4.9R). Once TP1 hits, stops to BE. First retest of the 200MA after the push — think we get a bounce.
+
+Risk to stop: 3.84% · TP1 1.5R · TP2 2.8R · TP3 4.9R
+
+Why it qualifies:
+- first tap of the rising 1H 200MA (385.043) after a 8% extension above it
+- impulse high at 406.31 is the natural first target
+- above the 1H/4H/daily 200MA
+- 7d: +7.8% vs BTC +6.6% (RS +1.2%)
+
+![chart](output/charts/2026-12-23_TESLA.png)
 
 ## Watchlist (next in line)
 
-- PEPE — ma_retest (score 8.36)
-- OPENAI — sr_flip (score 8.02)
-- BMT — sr_flip (score 8.0)
-- MINIMAX — ma_retest (score 7.98)
-- GOOGLSTOCK — sr_flip (score 7.59)
-- AVGOSTOCK — daily_breakout (score 7.49)
-- ORCL — ma_retest (score 7.33)
+- SPX500 — sr_flip (score 7.38)
+- TESLA — ma_retest (score 7.02)
+- GOOGLSTOCK — sr_flip (score 6.87)
+- VVV — daily_breakout (score 6.8)
+- AVGOSTOCK — daily_breakout (score 6.5)
+- AVGO — daily_breakout (score 6.49)
+- TRX — sr_flip (score 6.42)

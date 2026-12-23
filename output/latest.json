@@ -1,168 +1,167 @@
 {
-  "date": "2026-12-22",
-  "generated_utc": "2026-12-22T19:43:10+00:00",
-  "universe_size": 142,
-  "scanned": 141,
+  "date": "2026-12-23",
+  "generated_utc": "2026-12-23T19:01:13+00:00",
+  "universe_size": 143,
+  "scanned": 142,
   "btc": {
     "trend": "chop",
     "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": false,
-    "change_3d_pct": -3.33,
-    "last": 45344.0
+    "change_3d_pct": 0.16,
+    "last": 46928.5
   },
   "setups": [
     {
-      "symbol": "CL",
+      "symbol": "SPCX",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 84.53,
-      "stop": 82.51,
+      "entry": 157.4,
+      "stop": 155.0,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        87.65,
-        92.8,
-        96.85
+        161.7,
+        167.1,
+        176.3
       ],
       "tp_r": [
-        1.54,
-        4.09,
-        6.1
+        1.79,
+        4.04,
+        7.87
       ],
-      "risk_pct": 2.39,
-      "score": 9.564537559437678,
+      "risk_pct": 1.52,
+      "score": 9.402383909271085,
       "facts": [
-        "4H closed above the 83.52 resistance 2 bars ago and is holding above it, low already retested the level",
-        "level rejected price 34x before the flip",
-        "reclaim bar volume 8.2x the 20-bar average",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +11.7% vs BTC +2.4% (RS +9.3%)"
+        "4H closed above the 156.97 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 16x before the flip",
+        "reclaim bar volume 5.4x the 20-bar average",
+        "above the 1H/4H/daily 200MA",
+        "7d: +6.6% vs BTC +6.6% (RS +0.0%)"
       ],
       "chart_tf": "4h",
-      "level": 83.52,
+      "level": 156.97,
       "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-12-22_CL.png",
-      "alert": "Market long CL here at CMP (84.53). No DCA, 4H close under 82.51 for stops, TPs above \u2014 TP1 87.65 (1.5R) \u00b7 TP2 92.8 (4.1R) \u00b7 TP3 96.85 (6.1R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2026-12-23_SPCX.png",
+      "alert": "Market long SPCX here at CMP (157.4). No DCA, 4H close under 155 for stops, TPs above \u2014 TP1 161.7 (1.8R) \u00b7 TP2 167.1 (4.0R) \u00b7 TP3 176.3 (7.9R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     },
     {
-      "symbol": "ENA",
-      "kind": "ma_retest",
-      "label": "1H 200MA first retest",
-      "entry": 0.11498,
-      "stop": 0.1125,
-      "stop_tf": "1H",
+      "symbol": "SPCXSTOCK",
+      "kind": "sr_flip",
+      "label": "4H SR flip / retest",
+      "entry": 157.41,
+      "stop": 155.0,
+      "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.1193,
-        0.1221,
-        0.1294
-      ],
-      "tp_r": [
-        1.74,
-        2.87,
-        5.81
-      ],
-      "risk_pct": 2.16,
-      "score": 8.634149361268593,
-      "facts": [
-        "first tap of the rising 1H 200MA (0.114279) after a 18% extension above it",
-        "impulse high at 0.12949 is the natural first target",
-        "above the 1H/4H 200MA",
-        "still under the daily 200MA",
-        "7d: +18.9% vs BTC +2.4% (RS +16.5%)"
-      ],
-      "chart_tf": "1h",
-      "level": 0.11427944999999999,
-      "source": "okx",
-      "extra": {},
-      "chart": "output/charts/2026-12-22_ENA.png",
-      "alert": "Market long ENA here at CMP (0.11498). No DCA, 1H close under 0.1125 for stops, TPs above \u2014 TP1 0.1193 (1.7R) \u00b7 TP2 0.1221 (2.9R) \u00b7 TP3 0.1294 (5.8R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
-    },
-    {
-      "symbol": "TQQQ",
-      "kind": "ma_retest",
-      "label": "1H 200MA first retest",
-      "entry": 51.91,
-      "stop": 49.46,
-      "stop_tf": "1H",
-      "dca": null,
-      "tps": [
-        56.26,
-        61.75,
-        64.87
+        161.7,
+        167.0,
+        176.2
       ],
       "tp_r": [
         1.78,
-        4.02,
-        5.29
+        3.98,
+        7.8
       ],
-      "risk_pct": 4.72,
-      "score": 8.581394868292683,
+      "risk_pct": 1.53,
+      "score": 9.220332243291924,
       "facts": [
-        "first tap of the rising 1H 200MA (50.2173) after a 12% extension above it",
-        "impulse high at 55.13 is the natural first target",
-        "above the 1H/4H 200MA",
-        "7d: +21.5% vs BTC +2.4% (RS +19.1%)"
+        "4H closed above the 156.96 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 16x before the flip",
+        "reclaim bar volume 5.3x the 20-bar average",
+        "above the 1H/4H/daily 200MA",
+        "7d: +6.6% vs BTC +6.6% (RS +0.0%)"
+      ],
+      "chart_tf": "4h",
+      "level": 156.96,
+      "source": "mexc",
+      "extra": {},
+      "chart": "output/charts/2026-12-23_SPCXSTOCK.png",
+      "alert": "Market long SPCXSTOCK here at CMP (157.41). No DCA, 4H close under 155 for stops, TPs above \u2014 TP1 161.7 (1.8R) \u00b7 TP2 167 (4.0R) \u00b7 TP3 176.2 (7.8R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "TESLA",
+      "kind": "ma_retest",
+      "label": "1H 200MA first retest",
+      "entry": 394.35,
+      "stop": 379.2,
+      "stop_tf": "1H",
+      "dca": null,
+      "tps": [
+        416.4,
+        437.3,
+        468.5
+      ],
+      "tp_r": [
+        1.46,
+        2.83,
+        4.89
+      ],
+      "risk_pct": 3.84,
+      "score": 7.02011752858581,
+      "facts": [
+        "first tap of the rising 1H 200MA (385.043) after a 8% extension above it",
+        "impulse high at 406.31 is the natural first target",
+        "above the 1H/4H/daily 200MA",
+        "7d: +7.8% vs BTC +6.6% (RS +1.2%)"
       ],
       "chart_tf": "1h",
-      "level": 50.2173,
-      "source": "okx",
+      "level": 385.043,
+      "source": "mexc",
       "extra": {},
-      "chart": "output/charts/2026-12-22_TQQQ.png",
-      "alert": "Market long TQQQ here at CMP (51.91). No DCA, 1H close under 49.46 for stops, TPs above \u2014 TP1 56.26 (1.8R) \u00b7 TP2 61.75 (4.0R) \u00b7 TP3 64.87 (5.3R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
+      "chart": "output/charts/2026-12-23_TESLA.png",
+      "alert": "Market long TESLA here at CMP (394.35). No DCA, 1H close under 379.2 for stops, TPs above \u2014 TP1 416.4 (1.5R) \u00b7 TP2 437.3 (2.8R) \u00b7 TP3 468.5 (4.9R). Once TP1 hits, stops to BE. First retest of the 200MA after the push \u2014 think we get a bounce."
     }
   ],
   "watchlist": [
     {
-      "symbol": "PEPE",
-      "kind": "ma_retest",
-      "score": 8.36,
-      "entry": 3.889e-06,
-      "stop": 3.762e-06
-    },
-    {
-      "symbol": "OPENAI",
+      "symbol": "SPX500",
       "kind": "sr_flip",
-      "score": 8.02,
-      "entry": 1417.6,
-      "stop": 1400.0
+      "score": 7.38,
+      "entry": 7359.9,
+      "stop": 7234.0
     },
     {
-      "symbol": "BMT",
-      "kind": "sr_flip",
-      "score": 8.0,
-      "entry": 0.01527,
-      "stop": 0.01497
-    },
-    {
-      "symbol": "MINIMAX",
+      "symbol": "TESLA",
       "kind": "ma_retest",
-      "score": 7.98,
-      "entry": 28.56,
-      "stop": 27.84
+      "score": 7.02,
+      "entry": 394.35,
+      "stop": 379.2
     },
     {
       "symbol": "GOOGLSTOCK",
       "kind": "sr_flip",
-      "score": 7.59,
-      "entry": 290.05,
+      "score": 6.87,
+      "entry": 289.27,
       "stop": 282.6
+    },
+    {
+      "symbol": "VVV",
+      "kind": "daily_breakout",
+      "score": 6.8,
+      "entry": 30.897,
+      "stop": 28.7
     },
     {
       "symbol": "AVGOSTOCK",
       "kind": "daily_breakout",
-      "score": 7.49,
-      "entry": 388.88,
+      "score": 6.5,
+      "entry": 396.5,
       "stop": 384.3
     },
     {
-      "symbol": "ORCL",
-      "kind": "ma_retest",
-      "score": 7.33,
-      "entry": 117.8,
-      "stop": 113.8
+      "symbol": "AVGO",
+      "kind": "daily_breakout",
+      "score": 6.49,
+      "entry": 396.19,
+      "stop": 385.7
+    },
+    {
+      "symbol": "TRX",
+      "kind": "sr_flip",
+      "score": 6.42,
+      "entry": 0.2832,
+      "stop": 0.2802
     }
   ]
 }
