@@ -2,13 +2,13 @@
 
 **BTC context:** BTC chopping around its 4H MAs — no fresh breakdown, but keep size normal and stops honest. (3d +8.8%)
 
-Scanned 113 USDT perps; 39 raw setups; showing top 3.
+Scanned 112 USDT perps; 38 raw setups; showing top 3.
 
-## 1. PI — 4H SR flip / retest  (score 7.7)
+## 1. PI — 4H SR flip / retest  (score 7.6)
 
-> Market long PI here at CMP (0.05597). No DCA, 4H close under 0.05513 for stops, TPs above — TP1 0.05818 (2.6R) · TP2 0.05963 (4.4R) · TP3 0.06219 (7.4R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long PI here at CMP (0.0557). No DCA, 4H close under 0.05513 for stops, TPs above — TP1 0.05672 (1.8R) · TP2 0.05818 (4.3R) · TP3 0.05963 (6.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 1.50% · TP1 2.6R · TP2 4.4R · TP3 7.4R
+Risk to stop: 1.02% · TP1 1.8R · TP2 4.3R · TP3 6.9R
 
 Why it qualifies:
 - 4H closed above the 0.0558 resistance 6 bars ago and is holding above it, low already retested the level
@@ -16,25 +16,25 @@ Why it qualifies:
 - reclaim bar volume 1.5x the 20-bar average
 - above the 1H/4H 200MA
 - still under the daily 200MA
-- 7d: +5.8% vs BTC +8.1% (RS -2.3%)
+- 7d: +5.3% vs BTC +8.1% (RS -2.9%)
 
 ![chart](output/charts/2026-12-25_PI.png)
 
-## 2. XRP — 4H SR flip / retest  (score 6.9)
+## 2. BNB — 4H SR flip / retest  (score 6.4)
 
-> Market long XRP here at CMP (0.8126). No DCA, 4H close under 0.7915 for stops, TPs above — TP1 0.8505 (1.8R) · TP2 0.9385 (6.0R) · TP3 0.9614 (7.0R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
+> Market long BNB here at CMP (465.6). No DCA, 4H close under 461.1 for stops, TPs above — TP1 473.7 (1.8R) · TP2 480 (3.2R) · TP3 487.6 (4.9R). Once TP1 hits, stops to BE. SR flip trade — level flipped and holding, looking for continuation higher.
 
-Risk to stop: 2.60% · TP1 1.8R · TP2 6.0R · TP3 7.0R
+Risk to stop: 0.97% · TP1 1.8R · TP2 3.2R · TP3 4.9R
 
 Why it qualifies:
-- 4H closed above the 0.8012 resistance 8 bars ago and is holding above it, low already retested the level
-- level rejected price 16x before the flip
-- reclaim bar volume 3.1x the 20-bar average
+- 4H closed above the 466.8 resistance 4 bars ago and is holding above it, low already retested the level
+- level rejected price 6x before the flip
+- reclaim bar volume 1.0x the 20-bar average
 - above the 1H 200MA
 - still under the 4H/daily 200MA
-- 7d: +5.5% vs BTC +8.1% (RS -2.6%)
+- 7d: +5.1% vs BTC +8.1% (RS -3.1%)
 
-![chart](output/charts/2026-12-25_XRP.png)
+![chart](output/charts/2026-12-25_BNB.png)
 
 ## 3. PUMP — Daily range breakout  (score 6.2)
 
@@ -53,10 +53,10 @@ Why it qualifies:
 
 ## Watchlist (next in line)
 
-- PUMP — daily_breakout (score 6.21)
-- TUT — sr_flip (score 6.14)
-- VVV — daily_breakout (score 6.13)
-- PUMPFUN — daily_breakout (score 5.87)
-- XMR — daily_breakout (score 5.62)
+- TUT — sr_flip (score 6.2)
+- PUMPFUN — daily_breakout (score 5.88)
+- XMR — daily_breakout (score 5.7)
 - TRX — sr_flip (score 5.55)
+- JTO — sr_flip (score 5.37)
 - ALGO — sr_flip (score 5.27)
+- PIXEL — daily_breakout (score 5.2)
