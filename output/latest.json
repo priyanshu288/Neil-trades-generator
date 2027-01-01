@@ -1,167 +1,167 @@
 {
-  "date": "2026-12-31",
-  "generated_utc": "2026-12-31T20:17:49+00:00",
-  "universe_size": 145,
-  "scanned": 144,
+  "date": "2027-01-01",
+  "generated_utc": "2027-01-01T19:48:47+00:00",
+  "universe_size": 116,
+  "scanned": 115,
   "btc": {
-    "trend": "up",
-    "note": "BTC above its 4H 50/200MA \u2014 alts have a tailwind.",
+    "trend": "chop",
+    "note": "BTC chopping around its 4H MAs \u2014 no fresh breakdown, but keep size normal and stops honest.",
     "above_4h_200": true,
-    "change_3d_pct": 0.46,
-    "last": 49216.1
+    "change_3d_pct": 2.65,
+    "last": 49097.0
   },
   "setups": [
     {
-      "symbol": "PUMP",
+      "symbol": "CASHCAT",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 0.003613,
-      "stop": 0.003527,
+      "entry": 0.05128,
+      "stop": 0.05037,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        0.003767,
-        0.003888,
-        0.004562
+        0.05293,
+        0.05484,
+        0.05761
       ],
       "tp_r": [
-        1.79,
-        3.2,
-        11.03
+        1.81,
+        3.91,
+        6.96
       ],
-      "risk_pct": 2.38,
-      "score": 9.790647460433986,
+      "risk_pct": 1.77,
+      "score": 9.017022116021659,
       "facts": [
-        "4H closed above the 0.00357 resistance 6 bars ago and is holding above it, low already retested the level",
-        "level rejected price 1x before the flip",
-        "reclaim bar volume 1.6x the 20-bar average",
-        "above the 1H/4H/daily 200MA",
-        "7d: +15.4% vs BTC -0.3% (RS +15.6%)"
+        "4H closed above the 0.05099 resistance 2 bars ago and is holding above it, low already retested the level",
+        "level rejected price 5x before the flip",
+        "reclaim bar volume 12.6x the 20-bar average",
+        "above the 1H/4H 200MA",
+        "7d: +5.9% vs BTC -1.6% (RS +7.5%)"
       ],
       "chart_tf": "4h",
-      "level": 0.00357,
+      "level": 0.05099,
       "source": "okx",
       "extra": {},
-      "chart": "output/charts/2026-12-31_PUMP.png",
-      "alert": "Market long PUMP here at CMP (0.003613). No DCA, 4H close under 0.003527 for stops, TPs above \u2014 TP1 0.003767 (1.8R) \u00b7 TP2 0.003888 (3.2R) \u00b7 TP3 0.004562 (11.0R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+      "chart": "output/charts/2027-01-01_CASHCAT.png",
+      "alert": "Market long CASHCAT here at CMP (0.05128). No DCA, 4H close under 0.05037 for stops, TPs above \u2014 TP1 0.05293 (1.8R) \u00b7 TP2 0.05484 (3.9R) \u00b7 TP3 0.05761 (7.0R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
+    },
+    {
+      "symbol": "PUMP",
+      "kind": "daily_breakout",
+      "label": "Daily range breakout",
+      "entry": 0.003844,
+      "stop": 0.003511,
+      "stop_tf": "4H",
+      "dca": null,
+      "tps": [
+        0.004562,
+        0.00499,
+        0.005459
+      ],
+      "tp_r": [
+        2.16,
+        3.44,
+        4.85
+      ],
+      "risk_pct": 8.66,
+      "score": 8.931469153627718,
+      "facts": [
+        "daily close above the 20-day range high 0.003602 (1 day(s) ago) and holding",
+        "range depth 63% \u2192 measured move ~0.00499",
+        "above the 1H/4H/daily 200MA",
+        "7d: +21.1% vs BTC -1.6% (RS +22.7%)"
+      ],
+      "chart_tf": "4h",
+      "level": 0.003602,
+      "source": "okx",
+      "extra": {},
+      "chart": "output/charts/2027-01-01_PUMP.png",
+      "alert": "Market long PUMP here at CMP (0.003844). No DCA, 4H close under 0.003511 for stops, TPs above \u2014 TP1 0.004562 (2.2R) \u00b7 TP2 0.00499 (3.4R) \u00b7 TP3 0.005459 (4.8R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
     },
     {
       "symbol": "TESLA",
       "kind": "sr_flip",
       "label": "4H SR flip / retest",
-      "entry": 390.96,
+      "entry": 394.79,
       "stop": 385.1,
       "stop_tf": "4H",
       "dca": null,
       "tps": [
-        402.6,
         416.4,
-        428.7
+        428.7,
+        445.6
       ],
       "tp_r": [
-        1.99,
-        4.34,
-        6.44
+        2.23,
+        3.5,
+        5.24
       ],
-      "risk_pct": 1.5,
-      "score": 9.5150436836815,
+      "risk_pct": 2.45,
+      "score": 8.645162949181058,
       "facts": [
-        "4H closed above the 389.8 resistance 2 bars ago and is holding above it, low already retested the level",
+        "4H closed above the 389.8 resistance 7 bars ago and is holding above it, low already retested the level",
         "level rejected price 50x before the flip",
         "reclaim bar volume 5.1x the 20-bar average",
         "above the 1H/4H/daily 200MA",
-        "7d: -0.4% vs BTC -0.3% (RS -0.1%)"
+        "7d: +0.6% vs BTC -1.6% (RS +2.2%)"
       ],
       "chart_tf": "4h",
       "level": 389.8,
       "source": "mexc",
       "extra": {},
-      "chart": "output/charts/2026-12-31_TESLA.png",
-      "alert": "Market long TESLA here at CMP (390.96). No DCA, 4H close under 385.1 for stops, TPs above \u2014 TP1 402.6 (2.0R) \u00b7 TP2 416.4 (4.3R) \u00b7 TP3 428.7 (6.4R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
-    },
-    {
-      "symbol": "ACU",
-      "kind": "daily_breakout",
-      "label": "Daily range breakout",
-      "entry": 0.10948,
-      "stop": 0.1013,
-      "stop_tf": "4H",
-      "dca": null,
-      "tps": [
-        0.1213,
-        0.1333,
-        0.1475
-      ],
-      "tp_r": [
-        1.44,
-        2.91,
-        4.65
-      ],
-      "risk_pct": 7.47,
-      "score": 9.090812117722354,
-      "facts": [
-        "daily close above the 20-day range high 0.10394 (1 day(s) ago) and holding",
-        "range depth 40% \u2192 measured move ~0.13377",
-        "above the 1H/4H/daily 200MA",
-        "7d: +28.2% vs BTC -0.3% (RS +28.5%)"
-      ],
-      "chart_tf": "4h",
-      "level": 0.10394,
-      "source": "okx",
-      "extra": {},
-      "chart": "output/charts/2026-12-31_ACU.png",
-      "alert": "Market long ACU here at CMP (0.10948). No DCA, 4H close under 0.1013 for stops, TPs above \u2014 TP1 0.1213 (1.4R) \u00b7 TP2 0.1333 (2.9R) \u00b7 TP3 0.1475 (4.7R). Once TP1 hits, stops to BE. Daily range breakout \u2014 not missing this one, still looks good."
+      "chart": "output/charts/2027-01-01_TESLA.png",
+      "alert": "Market long TESLA here at CMP (394.79). No DCA, 4H close under 385.1 for stops, TPs above \u2014 TP1 416.4 (2.2R) \u00b7 TP2 428.7 (3.5R) \u00b7 TP3 445.6 (5.2R). Once TP1 hits, stops to BE. SR flip trade \u2014 level flipped and holding, looking for continuation higher."
     }
   ],
   "watchlist": [
     {
-      "symbol": "BTC",
-      "kind": "sr_flip",
-      "score": 8.94,
-      "entry": 49216.1,
-      "stop": 48700.0
+      "symbol": "PUMPFUN",
+      "kind": "daily_breakout",
+      "score": 8.51,
+      "entry": 0.003836,
+      "stop": 0.003509
     },
     {
-      "symbol": "PUMPFUN",
+      "symbol": "FARTCOIN",
       "kind": "sr_flip",
-      "score": 8.81,
-      "entry": 0.003615,
-      "stop": 0.003525
+      "score": 8.46,
+      "entry": 0.07171,
+      "stop": 0.06998
+    },
+    {
+      "symbol": "TUT",
+      "kind": "sr_flip",
+      "score": 8.0,
+      "entry": 0.01056,
+      "stop": 0.01029
     },
     {
       "symbol": "HYPE",
-      "kind": "sr_flip",
-      "score": 8.61,
-      "entry": 70.648,
-      "stop": 69.57
-    },
-    {
-      "symbol": "ETH",
-      "kind": "sr_flip",
-      "score": 8.51,
-      "entry": 1586.28,
-      "stop": 1565.0
-    },
-    {
-      "symbol": "BIO",
-      "kind": "sr_flip",
-      "score": 8.13,
-      "entry": 0.01327,
-      "stop": 0.0131
-    },
-    {
-      "symbol": "TURBO",
       "kind": "daily_breakout",
       "score": 7.9,
-      "entry": 0.000545,
-      "stop": 0.0004914
+      "entry": 73.078,
+      "stop": 70.03
+    },
+    {
+      "symbol": "TRX",
+      "kind": "sr_flip",
+      "score": 7.83,
+      "entry": 0.28675,
+      "stop": 0.2836
     },
     {
       "symbol": "VVV",
-      "kind": "ma_retest",
-      "score": 7.8,
-      "entry": 34.756,
-      "stop": 33.57
+      "kind": "daily_breakout",
+      "score": 7.79,
+      "entry": 38.979,
+      "stop": 37.95
+    },
+    {
+      "symbol": "ZAMA",
+      "kind": "sr_flip",
+      "score": 7.24,
+      "entry": 0.03703,
+      "stop": 0.03621
     }
   ]
 }
